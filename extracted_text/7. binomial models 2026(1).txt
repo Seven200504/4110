@@ -1,0 +1,596 @@
+=== PAGE 1 ===
+FIN4110: Options and
+Futures
+7. Binomial ModelsCUHK(SZ)
+Amy Li
+1
+
+=== PAGE 2 ===
+One-Period Binomial Models
+2 CUHK(SZ) 2025- 2026
+
+=== PAGE 3 ===
+Binomial
+ Assumptions
+ for
+Stock
+ Prices
+•Toderive anexact pricing formula foroptions, weneed to
+specify aspecific random process fortheunderlying stock
+prices .Binomial models usethemost basic structure .
+•Over each period intime, thestock price canmove from Sto
+either uSordS.
+uS
+S
+dS
+•Suppose thelength ofaperiod ishandR=erh.Toavoid
+arbitrage :
+u>R>d
+•Although thetreelooks simple, withenough periods, itisagood 
+approximation ofthereality.
+3 CUHK(SZ) 2025- 2026
+
+=== PAGE 4 ===
+An
+Example
+•Suppose thatS=50,u=2,d=0.5andR=1.25.
+100
+50
+25
+•What isthevalue ofaEuropean calloption withK=50one 
+period prior toexpiration?
+4 CUHK(SZ) 2025- 2026
+
+=== PAGE 5 ===
+An
+Example
+•Suppose thatS=50,u=2,d=0.5andR=1.25.
+100
+50
+25
+•What isthevalue ofaEuropean calloption withK=50one 
+period prior toexpiration?
+•Thepayoff oftheoption is
+C?50
+0
+•Likecash-carry trades, canwereplicate thispayoff using stock 
+andbond?
+5 CUHK(SZ) 2025- 2026
+
+=== PAGE 6 ===
+Replicating
+ Strategy
+•Construct thefollowing replicating portfolio: long∆shares of 
+thestock andBdollars ofbond.
+•Thepayoff from theportfolio:
+∆uS+RB=100∆ +1.25B
+∆S+B=50∆+B
+∆dS+RB=25∆ +1.25B
+6 CUHK(SZ) 2025- 2026
+
+=== PAGE 7 ===
+Replicating
+ Strategy
+•Construct thefollowing replicating portfolio: long∆shares of 
+thestock andBdollars ofbond.
+•Thepayoff from theportfolio:
+∆uS+RB=100∆ +1.25B
+∆S+B=50∆+B
+∆dS+RB=25∆ +1.25B
+•Denote Cuastheoption payoff intheupstate andCdasthe 
+option payoff inthedown state.
+•Tomatch theoption payoff, wechoose∆andBsuch that
+Cu=∆uS +RB 
+Cd=∆dS +RB 7 CUHK(SZ) 2025- 2026
+
+=== PAGE 8 ===
+•Solving these equations provides
+∆=
+B=Cu−Cd
+S(u−d) 
+uCd−dCu
+R(u−d)
+•∆isratio between thedifference intheoption payoff across the 
+upanddown states andthedifference inthestock payoff.
+8 CUHK(SZ) 2025- 2026
+
+=== PAGE 9 ===
+•Example: S=50,K=50,u=2,d=0.5,andR=1.25.Therefore,
+50
+∆=100−25=2/3
+and
+B=−13.33
+Finally, theoption value is
+C=∆S+B=20
+9 CUHK(SZ) 2025- 2026
+
+=== PAGE 10 ===
+An
+NPV
+Formula
+ for
+Option
+ Prices
+•Bysubstituting ∆andBintoC,weobtain
+C=Cu−CdS+uCd−dCu
+S(u−d) R(u−d)
+•Rearranging terms:
+R−d
+u−du−R
+u−d•Define p= ,then 1−p=
+•Andwe canrewrite Cas
+C=1
+𝑅𝑅[pCu+(1−p)Cd]
+10C=1
+𝑅𝑅[𝑅𝑅−𝑑𝑑
+𝑢𝑢−𝑑𝑑Cu+𝑢𝑢−𝑅𝑅
+𝑢𝑢−𝑑𝑑Cd]
+CUHK(SZ) 2025- 2026
+
+=== PAGE 11 ===
+Comments
+ on
+the
+Option
+ Pricing
+ Formula
+•Theoption pricing formula does notrequire that weknow 
+anything about
+1.investor’s attitudes toward risk 
+or
+2.howlikely thestock price willmove touSordS
+Does thismean thatchanges ininvestors’ attitude toward riskor
+changes ininvestors’ feeling about theprospects forastock are
+notreﬂected intheoption price?
+11 CUHK(SZ) 2025- 2026
+
+=== PAGE 12 ===
+How
+ to
+Interpret
+ p
+?
+•pisequal totheprobability thestock goes touSinaworld
+where everyone isriskneutral .
+•Ifeveryone isriskneutral, noasset would earn areturn forrisk
+since noonecares about risk.Then, what istheprobability the
+stock goes touStojustify thecurrent stock price S?
+12 CUHK(SZ) 2025- 2026
+
+=== PAGE 13 ===
+How
+ to
+Interpret
+ p
+?
+•pisequal totheprobability thestock goes touSinaworld
+where everyone isriskneutral .
+•Ifeveryone isriskneutral, noasset would earn areturn forrisk
+since noonecares about risk.Then, what istheprobability the
+stock goes touStojustify thecurrent stock price S?
+•Assume theprobability isx.NPVformula implies
+S=1[xuS+(1−x)dS]R
+Solving this equation for x
+u−dx=R−d=p
+13gives
+CUHK(SZ) 2025- 2026
+
+=== PAGE 14 ===
+•Given thatwedonotliveinariskneutral world, whyisthisof 
+interest?
+14 CUHK(SZ) 2025- 2026
+
+=== PAGE 15 ===
+•Given thatwedonotliveinariskneutral world, whyisthisof 
+interest?
+•Thisisofinterest because we canusethestock return distribution 
+inthishypothetical world toprice options ina“riskneutral” way, 
+i.e.,theoption price equals thediscounted expected value ofthe 
+payoffs atexpiration discounted attherisk-freerate.
+•ThisNPVformula isconsistent with thenoarbitrage principle.
+15 CUHK(SZ) 2025- 2026
+
+=== PAGE 16 ===
+How
+ to
+Interpret
+ ∆
+?
+•Recall thatC=∆S+B.Thus,∆gives thesensitivity ofthecall 
+price toachange inthestock price.
+•Equivalently, ittellsushowyoucanhedge therisk:
+•Tohedge alongposition inthecall,short∆shares ofthestock.
+16 CUHK(SZ) 2025- 2026
+
+=== PAGE 17 ===
+Two-Period Binomial Models
+17 CUHK(SZ) 2025- 2026
+
+=== PAGE 18 ===
+A
+Two
+-
+Period
+ Binomial
+ Tree
+uS
+dSu2S
+udS
+d2SS
+Each period, thestock price goes uptoamultiple ofu,orgoes down 
+toamultiple ofd.
+18 CUHK(SZ) 2025- 2026
+
+=== PAGE 19 ===
+An
+Example
+•S=50,u=2,d=0.5,andR=1.25
+•What isthepayoff ofaEuropean callwithK=50?
+19 CUHK(SZ) 2025- 2026
+
+=== PAGE 20 ===
+An
+Example
+•S=50,u=2,d=0.5,andR=1.25
+•What isthepayoff ofaEuropean callwithK=50?
+20 CUHK(SZ) 2025- 2026
+
+=== PAGE 21 ===
+•Ifyouareoneperiod from expiration andthestock price isuS. 
+Theproblem looks like
+•Thisisjustaone-period problem which weknow howtosolve. 
+Inparticular ,
+Cu=pCuu+(1−p)Cud=0.5×150+0.5×0=60.
+R 1.25
+21
+ CUHK(SZ) 2025- 2026
+
+=== PAGE 22 ===
+•Recall thatthisformula comes from replicating theoption 
+payoff using stock and bond:
+Cu=∆uSu+Bu
+Where:
+22 CUHK(SZ) 2025- 2026
+
+=== PAGE 23 ===
+•Ifyouareoneperiod from expiration andthestock price isdS. 
+Theproblem looks like
+Stock Price Option Price
+50
+0
+25
+Cd
+12.5
+0
+23 CUHK(SZ) 2025- 2026
+
+=== PAGE 24 ===
+•Then,
+Cd=pCud+(1−p)Cdd=0
+R
+•Thisformula comes from replicating theoption payoff using 
+stock andbond:
+Cd=∆dSd+Bd
+where
+∆d=0, Bu=0
+24 CUHK(SZ) 2025- 2026
+
+=== PAGE 25 ===
+•Ifyouaretwoperiods from expiration. Theproblem looks like
+25 CUHK(SZ) 2025- 2026
+
+=== PAGE 26 ===
+•Then,
+C=pCu+(1−p)Cd=0.5×60+0.5×0=24
+R 1.25
+•Thisformula comes from replicating theoption payoff using 
+stock andbond:
+C=∆S+B
+where
+∆=Cu−Cd 60 uCd−dCu
+uS−dS=100−25=0.8, B=R(u−d)=−16
+26 CUHK(SZ) 2025- 2026
+
+=== PAGE 27 ===
+General
+ Formulas
+ for
+Two
+-
+Period
+ Tree
+C=[pC+(1−p)C ]/R
+u uu ud
+u uu ud∆=(C−C)/(u2S−udS)
+u u uB=C−∆uSCuu
+Cud
+C
+ddC=[pC+(1−p)C ]/R
+d ud dd
+=(C−C)/(udS−d2S)∆d ud dd
+B=C−∆dS
+d d dpC+(1−p)C ]/R C=[
+=[p2u d
+uu ud ddC+2p(1−p)C +(1−p) C]/R2 2
+u d∆=(C−C)/(uS−dS)
+B=C−∆S
+•These formulas allow ustodynamically create asynthetic 
+option using aportfolio ofstock andbond.
+•Wehave tochange theportfolio asthestock price moves onthe tree.
+27 CUHK(SZ) 2025- 2026
+
+=== PAGE 28 ===
+Arbitraging Mispriced Options
+28 CUHK(SZ) 2025- 2026
+
+=== PAGE 29 ===
+Arbitraging
+ Mispriced
+ Options
+•Consider athree -period treewiththefollowing parameters:
+S=80,K=80,u=1.5,d=0.5,andR=1.1.
+R−d•Thisimplies thatp= =0.6.u−d
+•Wecandynamically create asynthetic option toreplicate this 
+option. Thecostis$34.08.
+•Ifthecallisselling for$36,howtoarbitrage?
+29 CUHK(SZ) 2025- 2026
+
+=== PAGE 30 ===
+Arbitraging
+ Mispriced
+ Options
+•Consider athree -period treewiththefollowing parameters:
+S=80,K=80,u=1.5,d=0.5,andR=1.1.
+R−d•Thisimplies thatp= =0.6.u−d
+•Wecandynamically create asynthetic option toreplicate this 
+option. Thecostis$34.08.
+•Ifthecallisselling for$36,howtoarbitrage?
+1.Selltherealcall
+2.Buythesynthetic call
+•What doyougetupfront?
+30 CUHK(SZ) 2025- 2026
+
+=== PAGE 31 ===
+Arbitraging
+ Mispriced
+ Options
+•Consider athree -period treewiththefollowing parameters:
+S=80,K=80,u=1.5,d=0.5,andR=1.1.
+R−d•Thisimplies thatp= =0.6.u−d
+•Wecandynamically create asynthetic option toreplicate this 
+option. Thecostis$34.08.
+•Ifthecallisselling for$36,howtoarbitrage?
+1.Selltherealcall
+2.Buythesynthetic call
+•What doyougetupfront?
+C−(∆S+B)=36−34.08=1.92
+31 CUHK(SZ) 2025- 2026
+
+=== PAGE 32 ===
+•Suppose thatthestock price is120twoperiods prior tooption 
+expiration. Ifyouclose your position atthatpoint, what willyou 
+getinthefollowing scenarios:
+•Ifthecallprice equals the“theoretical value”, $60.50, what isthe 
+payoff from closing yourposition?
+32 CUHK(SZ) 2025- 2026
+
+=== PAGE 33 ===
+•Suppose thatthestock price is120twoperiods prior tooption 
+expiration. Ifyouclose your position atthatpoint, what willyou 
+getinthefollowing scenarios:
+•Ifthecallprice equals the“theoretical value”, $60.50, what isthe 
+payoff from closing yourposition?
+•Ifthecallprice islessthan60.50, closing theposition yieldsmore 
+thanzerosince itischeaper tobuyback thecall.
+33 CUHK(SZ) 2025- 2026
+
+=== PAGE 34 ===
+•Suppose thatthestock price is120twoperiods prior tooption 
+expiration. Ifyouclose your position atthatpoint, what willyou 
+getinthefollowing scenarios:
+•Ifthecallprice equals the“theoretical value”, $60.50, what isthe 
+payoff from closing yourposition?
+•Ifthecallprice islessthan60.50, closing theposition yieldsmore 
+thanzerosince itischeaper tobuyback thecall.
+•Ifthecallprice ismore than60.50, closing outtheposition will 
+yield lessthan zero! What should wedonow?
+34 CUHK(SZ) 2025- 2026
+
+=== PAGE 35 ===
+Options on Dividend Paying Stocks
+35 CUHK(SZ) 2025- 2026
+
+=== PAGE 36 ===
+A
+Dividend
+ Paying
+ Stock
+•Consider astock withcontinuous dividend yield ofδ.
+•Suppose thatthestock price behaves intheusual way:
+uS
+S
+dS
+where uanddareex-dividend stock price movements.
+•Ifweinvest thedividend tobuymore shares, then 1share will 
+grow intoθ=eδhshares after oneperiod.
+•Howtocreate asynthetic option?
+36 CUHK(SZ) 2025- 2026
+
+=== PAGE 37 ===
+A
+Dividend
+ Paying
+ Stock
+•Payoffs ofacall option andasynthetic call:
+Option PriceSynthetic Call (∆Shares and $BinBonds)
+CC=max(uS−K,0)u
+C=max(dS−K,0)d∆S+B∆θuS+RB
+∆θdS+RB
+•Note thatyouhave∆shares, thisposition grows into∆θshares 
+because ofthedividend.
+37 CUHK(SZ) 2025- 2026
+
+=== PAGE 38 ===
+pdiv=•Bymatching thepayoffs across theupanddown states, wehave
+∆=Cu−CdB=uCd−dCu
+θS(u−d) R(u−d)
+Furthermore,
+C=∆S+B=pdivCu+(1−pdiv)Cd
+R
+whereR/θ−d
+u−d
+•The formulas are thesame asthose fornon-dividend paying 
+stocks, except theadjustment in∆andtherisk-neutral 
+probability pdiv.
+38 CUHK(SZ) 2025- 2026
+
+=== PAGE 39 ===
+American
+ Options
+ on
+Dividend
+ Paying
+ Stocks
+•ForanAmerican option, youhave thechoice toexercise atany 
+node onthetree. Howdoyoudecide?
+39 CUHK(SZ) 2025- 2026
+
+=== PAGE 40 ===
+American
+ Options
+ on
+Dividend
+ Paying
+ Stocks
+•ForanAmerican option, youhave thechoice toexercise atany node on
+thetree. Howdoyoudecide?
+•Exercise ifthecontinuation value islessthan theimmediate exercise
+payoff.
+•Anexample: S=45,u=1.2,d=1/1.2,θ=1.03,andR=1.025. Consider an
+American calloption with K=40.
+40 CUHK(SZ) 2025- 2026
+
+=== PAGE 41 ===
+Options on Currencies
+41 CUHK(SZ) 2025- 2026
+
+=== PAGE 42 ===
+Options
+ on
+Currencies
+•LetSbetheprice ofthecurrency indollars, i.e.,$1.73perBritish 
+pound.
+•LetRf=erfhbetheperperiod gross foreign risk-freerate.
+•LetRd=erdhbetheperperiod gross domestic risk-free rate.
+•Suppose thatthecurrency price behaves inthe usual way:
+uS
+S
+dS
+•Theforeign interest rateactslikeadividend yield. Ifwestart with
+∆units ofthecurrency, we willhave Rf∆units oneperiod later.
+•Howtocreate asynthetic option?
+42 CUHK(SZ) 2025- 2026
+
+=== PAGE 43 ===
+•Payoffs ofacall option andasynthetic call:
+CurrencySynthetic Call (∆inforeign and $Bindomestic
+CC=max(uS−K,0)u
+C=max(dS−K,0)dbonds)
+∆S+B∆RuS+R Bf d
+∆RdS+R Bf d
+•Note thatyouhave∆units offoreign currency, thisposition 
+grows into∆Rfunits because oftheinterest.
+43 CUHK(SZ) 2025- 2026
+
+=== PAGE 44 ===
+•Bymatching thepayoffs across theupanddown states, wehave
+∆=Cu−Cd uCd−dCu
+RfS(u−d)B=Rd(u−d)
+Furthermore,
+C=∆S+B=pcurrCu+(1−pcurr)Cd
+Rdwhere
+pcurr=Rd/Rf−d
+u−d
+•Theformulas aresimilar tothose fordividend paying stocks, 
+withRfreplacing θ.
+44 CUHK(SZ) 2025- 2026
+
+=== PAGE 45 ===
+Options on Futures
+45 CUHK(SZ) 2025- 2026
+
+=== PAGE 46 ===
+Options
+ on
+Futures
+•Suppose that thefutures price behaves inthefollowing way:
+FuF
+dF
+•Toprice anoption onthefutures price, wereplicate thepayoff 
+using thefuture andbond:
+Option PriceSynthetic Call (∆Futures and $Bin
+CC=max(uF−K,0)u
+C=max(dF−K,0)dBonds)
+B∆(uF−F)+RB
+∆(dF−F)+RB
+Note thatthepayoff from onefutures atexpiration isuF−For
+dF−F,instead ofuSordSforthestock option case.
+46 CUHK(SZ) 2025- 2026
+
+=== PAGE 47 ===
+•Bymatching thepayoffs across theupanddown states, wehave
+∆=Cu−Cd (1−d)Cu+(u−1)Cd
+F(u−d)B =R(u−d)
+Furthermore,
+C=B=pfutureCu+(1−pfuture )Cd
+R
+where1−d
+pfuture =u−d
+•Theformulas aresimilar tothose fordividend paying stocks, 
+withθ=R.
+47 CUHK(SZ) 2025- 2026
+
+=== PAGE 48 ===
+Extra: Quiz
+48 CUHK(SZ) 2025- 2026
+
+=== PAGE 49 ===
+Review Questions
+•1a.) In a one -period binomial model, let S = $100, K = $95, r = 8%, h = 
+0.5. Let u = 1.3, and d = 0.8. What is the price of a European put?
+A. $5.76
+B. $7.47
+C. $9.81D. $12.52
+•1b.) Suppose you observe a put price of $8. What is the arbitrage?
+A. buy call option and sell synthetic call
+B. sell put option and buy synthetic call
+C. buy put option and sell synthetic putD. sell put option and buy synthetic put
+49 CUHK(SZ) 2025- 2026
+
+=== PAGE 50 ===
+Review Questions
+•2. Suppose IBM is currently selling for $100 per share, the one period 
+effective risk free rate is 8% and IBM pays no dividends over the period. 
+Consider a one period European call on IBM with K=$50.
+•a) IBM will either go up by 20% or down by 5%. What is the value of the call 
+one period from expiration?
+•b) Now suppose IBM will go up by 40% or down by 40%. What is the value of the call one period from expiration?  Explain any change or lack of it 
+relative to part a).
+•c) Now suppose IBM will go up by 40% or down by 60%. What is the value of 
+the call one period from expiration?  Explain any change or lack of it 
+relative to parts a) and b).
+50 CUHK(SZ) 2025- 2026
+
+=== PAGE 51 ===
+Review Questions
+•3. Consider the following data (interest rate is per period):
+S = 100; K = 75 ; R = 1.20 ; u = 1.5 ; d = 0.5
+•a) What is the binomial price of a European call option with two periods until 
+expiration? What is the price of an American option with the same strike price 
+and same time to expiration. Is there ever early exercise?
+•b) Show that the binomial option price for a European put option with two 
+periods to go until expiration is 3.125. Show that the binomial price for an American put is 6.25. Can you conclude from the difference in prices alone 
+that early exercise may be optimal? When is it optimal?
+•c) Use your answers to (a) and (b) to verify that put call parity holds for 
+European options, but not for American options.
+51 CUHK(SZ) 2025- 2026

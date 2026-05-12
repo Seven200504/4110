@@ -1,0 +1,590 @@
+=== PAGE 1 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+FIN4110: Options and
+Futures
+1. IntroductionCUHK(SZ)
+Amy Yazhu Li
+1
+
+=== PAGE 2 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.comFIN4110: The  Course
+2 CUHK(SZ) 2025 -2026
+
+=== PAGE 3 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com•Background
+•This course covers the key concepts of derivatives and 
+their application in asset pricing, risk management, 
+and corporate finance. 
+•By the end of this course, you will have a solid 
+knowledge of how derivatives work, how they are 
+used, and how they are priced. 
+•Emphasis is not only on theoretical concepts, but also 
+on the practical value with exercise material, 
+discussions, in -class case studies and guest lectures.
+3 CUHK(SZ) 2025 -2026
+
+=== PAGE 4 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Course overview
+•Forwards and Futures (Lectures 1 -5) 
+•Working with interest rates
+•Difference between forwards, futures and swaps
+•Concept of no -arbitrage tables
+•Determine forward prices for different underlying assets
+•Academic research on commodity futures 
+•Options (Lectures 6 -8)
+•Properties of options and put -call parity 
+•Binomial option pricing 
+•Black -Scholes formula and implied volatility
+•Student presentations (In-class)
+•Guest speakers
+•Derivatives in China
+•Derivatives and AI4 CUHK(SZ) 2025 -2026
+
+=== PAGE 5 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com•Course material
+•McDonald, Robert, Derivatives Markets. Addison Wesley, Boston. 3rd edition
+   Other editions can also be used
+•Lectures and problem sets (slides and notes)
+•Course assessment method
+•Assignments (6 sets)   20%
+•Final Exam    60%
+•Group Project (with presentation)  20%
+•Teaching assistant
+•Chloe Li (chloeli@cuhk.edu.cn) 
+5 CUHK(SZ) 2025 -2026
+
+=== PAGE 6 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com6 CUHK(SZ) 2025 -2026Week Week Begin Week End Assignment Deadline Tutorial
+week 1 Jan. 5th Jan. 9th
+week 2 Jan. 12th Jan.16th Jan.15th Assignment 1
+week 3 Jan. 19th Jan.23th Jan.23th
+week 4 Jan. 26th Jan.30th Jan.29th Assignment 2 Tutorial 1
+week 5 Feb. 2nd Feb. 6th Feb. 28th
+week 6 Mar. 2nd Mar. 6th Mar. 5th Assignment 3 Tutorial 2
+week 7 Mar. 9th Mar. 13th Mar. 13th
+week 8 Mar. 16th Mar. 20th Mar. 19th Assignment 4 Tutorial 3
+week 9 Mar. 23th Mar. 27th Mar. 27th
+week 10 Mar. 30th Apr. 3rd Apr. 2nd Assignment 5 Tutorial 4
+week 11 Apr. 7th Apr. 10th Apr. 10th
+week 12 Apr. 13th Apr. 17th Apr. 16th Assignment 6 Tutorial 5
+week 13 Apr. 20th Apr. 24th Apr. 24th
+week 14 Apr. 27th Apr. 31th Tutorial 6
+week 15 May 6th May  8th•Homework assignments and tutorials are below. For questions about the assignments, please 
+   contact our TA: chloeli@cuhk.edu.cn
+
+=== PAGE 7 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.comIntroduction to Derivatives Markets
+7 CUHK(SZ) 2025 -2026
+
+=== PAGE 8 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+What
+ A
+r
+e
+Deri
+v
+ati
+v
+e
+s
+?
+•Definition: A financial instrument that has a value determined by 
+the price of something else.
+•Ethymological :  dērīvātus  (lat.) – ”to draw off from” 
+•Example: An agreement where a farmer pays 1 RMB if the price 
+of wheat is greater than 3 RMB in the future and receives 1 RMB 
+if the price of wheat is less than 1 RMB in the future. This 
+agreement is a derivative.
+•Such a contract can be used to speculate on the price of wheat, 
+or it can be used to reduce risk. It is not the contract itself, but 
+how it is used, and who uses it, that determines whether or not it 
+is risk -reducing.
+8 CUHK(SZ) 2025 -2026
+
+=== PAGE 9 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Basic Types of 
+ Deri
+v
+ati
+v
+e
+s
+•A forward (or futures) contract isanagreement tobuyorsell
+anasset ata future date at a price speciﬁed by the forward  
+(or futures) contract. Thepayoff foralongposition is
+ST−F0,T
+•Acalloption istheright tobuyanasset on(orpossibly before)
+afuture date, ataprice, K,speciﬁed bytheoption contract .The
+payoff is
+max[0,ST−K]
+•Aputoption istheright tosellanasset on(orpossibly before) a 
+future date, at a price, K, speciﬁed by the option contract. The 
+payoff is
+max[0,K−ST]
+9 CUHK(SZ) 2025 -2026
+
+=== PAGE 10 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+The
+His
+t
+ory
+of
+Deri
+v
+ati
+v
+es
+Mar
+k
+ets
+•In 17th-century ,  options  were used to trade tulip bulbs  in the 
+Netherlands;  forward contracts  were used to trade  rice in Asia.
+•Modern derivatives markets started in1970s.
+•Thelarge volatility ofinterest rates andexchanges rates in1970s created
+great demands ofhedging.
+•Black , Scholes (1973) and Merton (1973) made a break -through in the
+pricing ofoptions.
+•In1972, theChicago Mercantile Exchange  (CME) started trading futures 
+contracts oncurrencies.
+•The Chicago Board ofOptions Exchange (Cboe) wasfounded in1973to 
+trade stock options.
+•Inthelater 1970s andearly 1980s, theswaps andexotics markets
+tookoff overthecounter .
+•Rapid growth inlate 1990s duetosecuritization andmany technological
+innovations. 10 CUHK(SZ) 2025 -2026
+
+=== PAGE 11 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com11
+Recent State of Derivatives Markets 
+•In 2009, the first Micro -E mini products in FX were launched.
+•The following year, E -Micro gold futures were launched
+•These futures are open to smaller traders
+•In 2017, the CME and Cboe  each introduced Bitcoin futures 
+contracts.
+•In 2019, the first ESG index derivative was launched by Eurex 
+as the market for sustainable funds continued to grow.
+•Throughout the 2020s, AI -assisted trading has been on the rise 
+revolutionizing hedging and speculative strategies in derivatives 
+markets, e.g. by forecasting volatility and adjusting risk through 
+sentiment analysis.
+CUHK(SZ) 2025 -2026
+
+=== PAGE 12 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Exchange
+ -
+traded derivatives markets vs. OTC markets
+•Derivatives can be traded on exchanges or over the 
+counter (OTC). 
+•Exchange -traded derivatives are standardized and settled 
+via a clearing house, while OTC derivatives are customized 
+and directly negotiated with a dealer.
+•Exchange activity is public and highly regulated. OTC 
+trading is not easy to observe or measure and is generally 
+less regulated.
+•For many categories of financial claims, the value of OTC 
+trading is greater than the value traded on exchanges.
+12 CUHK(SZ) 2025 -2026
+
+=== PAGE 13 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Size of OTC and exchange
+ -
+traded derivatives markets
+Source:  BIS, Basel
+13 CUHK(SZ) 2025 -2026
+
+=== PAGE 14 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Derivatives by category
+Source:  FIA ETD Tracker14
+Futures  Volume by Year
+Options  Volume by Year
+CUHK(SZ) 2025 -2026
+
+=== PAGE 15 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Derivatives by regions
+15
+Source:  FIA ETD TrackerFutures  Volume by Region
+Options  Volume by Region
+CUHK(SZ) 2025 -2026
+
+=== PAGE 16 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+W
+h
+y
+Do
+Deri
+v
+ati
+v
+es
+Mat
+t
+e
+r
+?
+•Standard answer: Because theypermit transfer ofrisk(like 
+insurance) .
+•They make risktransfer (and speculation, andinvestment ) cheaper .
+•Lower transactions costs (commissions, fees, bid-offer spreads)
+•Minimize taxes
+•Avoid regulatory constraints
+•Simplify credit problems
+•Lump many transactions together
+•In other  words,  they get around  market  imperfections.
+16 CUHK(SZ) 2025 -2026
+
+=== PAGE 17 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+E
+x
+amp
+l
+es
+•Investors wish to reclaim withholding tax on dividends .
+•Problem:  foreign investors r eclaiming withholding tax on UK 
+dividends involves legal costs, andmaynoteven beallowed.
+•Solution: ﬁnd a local tax-exempt institution to swap pre-tax 
+cash-ﬂows from equities forﬁxed payment s.
+•A CEO hasmassive exposure tohiscompany’s stock price 
+through restricted stock options.
+•Problem: legally barred from selling hisstocks.
+•Solution: sellstock index future.
+•Portfolio manager wants tolower riskinfalling markets.
+•Problem: constant rebalancing is expensive in time and 
+commissions.
+•Solution: buylong-term putoption onportfolio.
+•Conclusion: derivatives matter because markets aren’t perfect.
+17 CUHK(SZ) 2025 -2026
+
+=== PAGE 18 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Who
+U
+se
+s
+Deri
+v
+ati
+v
+e
+s
+?
+•Participants in derivatives markets are often classified as 
+either “hedgers” or “speculators”.
+•Hedgers enter a derivative contract to protect against 
+adverse changes in the values of their assets or liabilities. 
+Speculators attempt to profit from anticipating changes in 
+market prices or credit events.
+•Bartram,  Brown  and Fehle  (2009) examine  7319 non-ﬁnancial  
+ﬁrms from 50 countries  in 2000-2001. Across all countries:
+•60.3% of the firms use derivatives in general. 
+•45.2%  of the ﬁrms use exchange  rate derivatives.
+•33.1% of the  ﬁrms use interest  rate derivatives.
+•10% of the  ﬁrms use commodity  derivatives.
+•Financial ﬁrms
+•In2003,thebankswiththe 25largestderivativesportfolios held
+96.6% of the derivatives for trading purposes and 3.4% for risk 
+management needs.18 CUHK(SZ) 2025 -2026
+
+=== PAGE 19 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+How
+W
+ell
+Do
+W
+e
+Know
+ What
+ about
+ Deri
+v
+ati
+v
+e
+V
+a
+lu
+e
+?
+•Valuation ofﬁnancial derivatives iscomplicated.
+•Even for the standard exchange -traded options, many simplifying 
+assumptions areneeded intheBlack -Scholes formula.
+•In January 2004, the National Australian Bank reported currency 
+option losses inexcess ofUS$280 million thatwere attributed to 
+incorrect valuation andriskmanagement failure.
+•In the ﬁnancial crisis of 2007-2008, a signiﬁcant portion of the 
+investment banking system closed down , partially due to the 
+losses from mortgage backed securities andcredit derivatives.
+•Derivatives areadouble -edged sword .They canfacilitate risk
+management andrisksharing  butcanalsocreate riskandbe
+used tohiderisk.
+16 CUHK(SZ) 2025 -2026
+
+=== PAGE 20 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Risk
+of
+Deri
+v
+ati
+v
+es
+to
+F
+irms
+•Challenging tasks ofassessing riskinderivatives
+•Many reasons: complexity in contracts, entangled counterparties, 
+andtwisted incentives.
+•Derivatives canpotentially make accounting statements less 
+transparent.
+•Many derivatives are highly illiquid, thushasto bemarked to
+models instead ofthemarkets.
+•Enron hadahuge portfolio ofderivatives, including many 
+contracts withlongmaturities.
+•Many banks nowareloaded withdifﬁcult to value derivatives.
+•Warren Buffett called “derivatives areﬁnancial weapons ofmass 
+destruction, carrying dangers that, while now latent, are 
+potentially lethal”.
+•The ultimate challenge: we need to understand the hidden 
+assumptions used in valuation and hidden incentives to 
+institutions andtraders. 20 CUHK(SZ) 2025 -2026
+
+=== PAGE 21 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.comPreliminary Concepts
+21 CUHK(SZ) 2025 -2026
+
+=== PAGE 22 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Four Basic Payoffs
+In these  ﬁgures, think of the “random  variable” as a stock  price.
+22 CUHK(SZ) 2025 -2026
+
+=== PAGE 23 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+The
+B
+a
+sic
+Insight
+•Howcanwe value derivatives?
+•More fundamentally, howdowevalue anything?
+•Twofundamen talapproaches:
+•Absolute pricing: deduce thenecessary discount ratebased ona 
+theory about investors’ preference toward risk.
+•Relative pricing: ﬁndanother asset with asimilar payoff anduse 
+itsprice asareference.
+Absolut ePricing
+*requires strong 
+model assumptions.
+*gives potentially 
+imprecise results.RelativePricing
+*requires similar securities 
+tobetrading.
+*doesn’t tellyouhow
+theywerepriced,
+butgives precise price.
+23 CUHK(SZ) 2025 -2026
+
+=== PAGE 24 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+The
+No
+-
+Arbit
+r
+a
+g
+e
+P
+rincipl
+ e
+•Anarbitrage isatrading strategy that creates afreelunch:
+•A portfolio of securities (long + short) with a zero net value now , 
+nonegative value inanyfuture state, butapositive value insome 
+future states;
+•Oraportfolio withanegative value nowandanon-negative 
+payoff inanyfuture state.
+•Inanefﬁcient ﬁnancial market, arbitrage opportunities cannot 
+existforlong.
+•Implication: two securities with the same payoff must have the 
+same price.
+•Howtoprice aderivative?
+•If youwant to buyaderivative, what isthecostofreplicating the 
+payoff yourself?
+•If youalready soldaderivative, what isthecostofhedging it?
+24 CUHK(SZ) 2025 -2026
+
+=== PAGE 25 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+In
+t
+e
+r
+est
+R
+a
+t
+e
+C
+o
+n
+v
+entions
+•Wefrequently compute present value factors, i.e.,theprice at
+time tofonedollar paidattime T(theprice ofazerocoupon
+bond) .
+•Instead ofquoting prices, itiscommon toquote interest rates
+thatcanbeused toconstruct zero-coupon bond prices .
+•Interest ratequoting conventions are arbitrary anddifferent 
+conventions are used in different markets and for different 
+kinds ofinstruments.
+•Weprimarily usetwo different quoting conventions:
+•Effective annual rate:If$1invested today pays1+Rinoneyear ,R
+istheeffective annual rate.
+•Continuously compounded rate:If$1invested today payser  inone 
+year,ristheannu alizedcontinuous ly compounded rate.
+25 CUHK(SZ) 2025 -2026
+
+=== PAGE 26 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Mo
+r
+e
+on
+C
+ 
+ontinuous
+ C
+ompounding
+•Ifristhecontinously compounded rateandRtheeffective 
+annu alrate,wehave
+er=1+R
+ln(1+R)=r
+where eistheexponential function and lnisthelogarithmic 
+function.
+•Thedeﬁnition ofeistheamount ofmoney youwould have after 
+one year if you invested $1 and earned a continously 
+compounded rateof100%:
+•If youinvestforTyearsat r,youendupwith erT.
+•Thepresent value factor istherefore e−rT.
+26 CUHK(SZ) 2025 -2026e = lim
+𝑛→∞1+1
+𝑛𝑛
+ = 2.71828182845905
+
+=== PAGE 27 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+The
+Bid
+-
+Ask
+Sp
+r
+e
+ad
+•Customers desire immediacy ;dealers arepatient.
+•Theprice at which adealer offers tobuy(your selling price) is 
+thebidprice.
+•The price at which adealer offers to sell(your purchase price) is 
+calledtheaskorofferprice.
+•Since dealers have to becompensated forproviding immediacy,
+bidprice<offerprice.
+27 CUHK(SZ) 2025 -2026
+
+=== PAGE 28 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Short
+ S
+a
+l
+es
+•A short sale is the opposite of a long position .
+•Short sales areused for
+•speculation thattheprice willdrop
+•ﬁnancing (borrowing)
+•hedging alongposition
+•Inpractice ashort saleentails
+•Entering asellorder andborrowing theasset todeliver tothe 
+buyer . (The securities lender keeps the proceeds and pays 
+interest —the short rebate —totheshort-seller .)
+•Making dividends orother interim payments tothelender .
+•Buying theasset andreturning ittothelender .
+•Proﬁt ontheshort saledepends onthedifference between the 
+initial saleprice andﬁnalpurchase price.
+•Thedifference between theborrowing rateandtheshort rebate 
+can beinterpreted asafee(lease rate)forborrowing thesecurity .28 CUHK(SZ) 2025 -2026
+
+=== PAGE 29 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.comExtra: Quiz
+29 CUHK(SZ) 2025 -2026
+
+=== PAGE 30 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Review Questions
+•1) Who from the following list would be considered a speculator 
+by entering into a futures or options contract on commodities?
+•A) Farmer
+•B) Corn delivery truck driver
+•C) Food manufacturer
+•D) None of the above
+•2) A firm provides a service that benefits from decreasing 
+employment. This firm has a risk exposure to macro events. All 
+other variables being equal, which of the following derivative 
+securities is the firm most likely to use to hedge its exposure?
+•A) Short position in an economic futures
+•B) Long position in an economic futures
+•C) Short position in an interest rate futures
+•D) Long position in an interest rate futures
+30 CUHK(SZ) 2025 -2026
+
+=== PAGE 31 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Review Questions
+•3) What is the cost of 100 shares of SwiftLine  Inc. stock given 
+that the bid -ask prices are $40.50 - $41.25 and a $20.00 
+commission per transaction exists?
+•A) $4,050
+•B) $4,125
+•C) $4,145
+•D) $4,165
+31 CUHK(SZ) 2025 -2026

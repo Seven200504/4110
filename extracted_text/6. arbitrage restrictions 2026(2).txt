@@ -1,0 +1,539 @@
+=== PAGE 1 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+FIN4110: Options and
+Futures
+6. Arbitrage 
+restrictionsCUHK(SZ)
+Amy Yazhu Li
+1
+
+=== PAGE 2 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.comPut-Call Parity
+ 
+2 CUHK(SZ) 2025 -2026
+
+=== PAGE 3 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Arbitrage
+ Restrictions
+•Arbitrage restrictions arerestrictions onthepossible prices of
+putsandcalls.
+•Ifthese restrictions areviolated, aninvestor canearn anarbitrage
+profit .
+•Anarbitrage profit istheprofit earned onaportfolio withthe
+following twocharacteristics :
+1.self-financing
+2.riskless
+•What rateofreturn should aportfolio withthese characteristics
+earn?
+•These restrictions areverygeneral, since they donotrequire we
+know anything about investor riskpreferences orthestochastic
+behavior ofstock prices .
+•Arbitrage restrictions allowed ustopindown futures and
+forward prices .Canwedothesame thing foroption prices?
+3 CUHK(SZ) 2025 -2026
+
+=== PAGE 4 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Put
+-
+Call
+Parity
+•Therelationship between thevalues ofEuropean putsandcalls 
+withthesame expiration date, same exercise price andsame 
+underlying asset.
+•Canwecreate thepayoff diagram ofacalloption using the 
+underlying asset, putoptions andbonds?
+•Such a position is called a “synthetic” call.
+•Canwe create thepayoff diagram ofaputoption using the 
+underlying asset, calloptions and bonds?
+•Such a position is called a “synthetic” put.
+4 CUHK(SZ) 2025 -2026
+
+=== PAGE 5 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Replicating
+ a
+European
+ Call
+•Thecashﬂow from alongcall:
+Today AtExpiration
+ST<K      ST>K
+long1call(K)−C 0      ST−K
+•Areplicating portfolio:
+Today AtExpiration
+     ST<K  ST>K
+long1put(K)
+long1share−P
+-SK−ST0
+ST ST
+Total −P−S K       ST
+•Thecashﬂows don’t match! They areoffbyKatexpiration.
+5 CUHK(SZ) 2025 -2026
+
+=== PAGE 6 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com•Adjust thecashﬂows byborrowing PV(K)now:
+Today AtExpiration
+ST<K      ST>K
+long1put(K) −P K−ST 0
+long1share -S ST ST
+borrow PV(K) Ke−rT−K −K
+Total −P−S+Ke−rT0 ST−K
+Nowthecashﬂows arethesame at expiration .
+•These portfolios have thesame payoff atT:
+1.long1call(K)
+2.long1put(K)+long1share +borrow Ke−rTdollars (synthetic call)
+•They must costthesame toacquire attime0:
+C=P+S−Ke−rT
+6 CUHK(SZ) 2025 -2026
+
+=== PAGE 7 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com•Example: Suppose that
+•K=40
+•S=40
+•r=10%
+•T=0.5
+•C=4.5
+•P=2.41
+•Theput-callparity isviolated!
+C=4.5>P+S−Ke−rT=2.41+40−40e−10%×0.5=4.36
+•Howtoarbitrage?
+•Buy low and sell high
+•Apositive signimplies alongposition (buying orlending), while a 
+negative signimplies ashort position (sellingorborrowing).
+7 CUHK(SZ) 2025 -2026
+
+=== PAGE 8 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com•Thecashﬂows associated withthearbitrage strategy:
+Today AtExpiration
+ST<K      ST>K
+short 1call
+long1put
+long1share 
+borrow Ke−rTC=4.5
+−P=−2.41
+−S=−40
+Ke−rT=38.040       40−ST
+40−ST       0
+ST             ST
+−40      −40
+Total 0.14 0         0
+8 CUHK(SZ) 2025 -2026
+
+=== PAGE 9 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com•Suppose thatC<P+S−Ke−rT.What isthearbitrage?
+•Put-CallParity gives the“recipe” formaking asynthetic call.
+•Howwould youmake asynthetic put?
+•Howwould youmake asynthetic share?
+9 CUHK(SZ) 2025 -2026
+
+=== PAGE 10 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Put
+-
+Call
+Parity
+ for
+Options
+ on
+Currencies
+•LetSbetheprice oftheforeign currency indollars (i.e.,$1.73per 
+British pound). Letrfbetheforeign risk-freerate. Letrdbethe 
+domestic risk-freerate.
+•Thecashﬂow from alongcall:
+Today AtExpiration
+ST<K       ST>K
+long1call(K)−C 0       ST−K
+10 CUHK(SZ) 2025 -2026
+
+=== PAGE 11 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com•Thecashﬂow from asynthetic call:
+Today AtExpiration
+ST<KST>K
+long1put(K) −P K −ST 0
+longe−rfTunits of
+theforeign currency
+and invest atrf−Se−rfT
+ST ST
+borrow Ke−rdTKe−rdT-K -K
+Total −P−Se−rfT+Ke−rdT0 ST−K
+•Therefore, thePut-Callparity forcurrency options:
+C=P+Se−rfT−Ke−rdT
+11 CUHK(SZ) 2025 -2026
+
+=== PAGE 12 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Put
+-
+Call
+Parity
+ for
+Options
+ on
+Futures
+•Consider options written onafutures contract. The futures 
+contract expires atT2,while theoptions contracts expire atT 
+before T2.
+•LetFbethefutures price now. LetFTbethefutures price when 
+theoptions expire.
+•Thecashﬂow from alongfutures position:
+Today AtOption Expiration (T)
+FT<K          FT>K
+long1futures 0 FT−F           FT−F
+12 CUHK(SZ) 2025 -2026
+
+=== PAGE 13 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com•Thecashﬂow from aportfolio ofoptions onfutures:
+Today AtOption Expiration (T)
+FT<KFT>K
+long1call(K) −C 0 FT−K
+short 1put(K) P FT−K 0
+lendPV(K−F) −(K−F)e−rTK-F K-F
+Total −C+P−(K−F)e−rTFT−F FT−F
+•Therefore, thePut-Callparity forfutures options:
+C=P+Fe−rT−Ke−rT
+13 CUHK(SZ) 2025 -2026
+
+=== PAGE 14 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com3Com/Palm
+14
+
+=== PAGE 15 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+3Com/Palm
+•On3/2/2000, 3Com soldafraction ofitsstakes inPalm viaIPO 
+forPalm (equity carveout).
+•3Com retained 95% of shares.
+•Pending IRS approval, intention tospin offremaining shares of 
+Palm to3Com’s shareholders before yearend.
+•3Com shareholders willget1.5shares ofPalm forevery share of 
+3Com thattheyowned.
+•Thisevent putinplaytwoways inwhich aninvestor could buy 
+Palm.
+1.Buy150shares ofPalm directly; or
+2.Buy100shares of3Com, thereby acquiring aclaim to150shares of 
+Palm plusaportion of3Com’s other assets.
+15
+
+=== PAGE 16 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Arbitrage
+ Opportunity
+•Before the Palm IPO,3Com closed at$104.13 pershare.
+•After thefirstdayoftrading, Palm closed at$95.06/share 
+(implying 3Com should have jumped to nolessthan $142.59). 
+Instead ,3Com fellto$81.81/share.
+•What isthe“stubvalue”of3Com (theimplied value of3Com’s 
+non-Palm assets)?
+•-$60.78/share (stock market thought thevalue of3Com’s non-Palm 
+business wasminus 23billion dollars!)
+•Anyarbitrage opportunity?
+•buy 100shares of 3Com andshort 150shares ofPalm
+•Thisposition essentially buys 3Com stubforminus -$60.78.
+•Ifthings goasplanned, wewillmake money for sureinlessthan a 
+year.
+16
+
+=== PAGE 17 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com•Howcould thishappen?
+•Apparently , many irrational investors whowere willing topayover
+$2.5 billion dollars tobuyexpensive shares ofPalm rather than buy 
+cheap Palm shares embedded in3Comandget3Comthrown in.
+•Butwhydidn’tarbitrageurs takeadvantage ofthis?
+•Shorting stocks isusually easy. However , atthetime, shorting 
+Palm shares wasdifficult.
+•Shorting requires borrowing shares toshort. Borrowing shares is 
+decentralized, much like asearch market.
+•Short interest canonlygrow somuch each dayproportional to 
+shares traded (ﬂoat).
+•Over time, short interest inPalm grew tonearly 150%ofshares
+outstanding, asthe“stubvalue”went from negative topositive .
+Seeattached figure .
+17
+
+=== PAGE 18 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Stub
+ Value
+ of 
+3Com
+FIg.5.—3Com/Palm: actual stub, synthetic stub, and short interest, March 3,2000–July 21, 2000
+18
+
+=== PAGE 19 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Synthetic
+ Short
+ Position
+•Could oneprofit from asynthetic short position inPalm shares 
+through options?
+•Palm Options on3/17/2000
+-LIBOR 3-month =6.125%, 6-month =6.3125%
+-Stock prices: Palm =55.25, 3Com =68.
+-Option prices:
+CallBid CallAsk PutBid 
+May55 5.75 7.2510.625
+August 55 
+November 55PutAsk
+12.625
+9.25 10.75 17.25 19.25
+10 11.521.625 23.625
+Mayoptions expire 5/20/00. August options expire 08/19/00. 
+November options expire 11/18/00.
+19
+
+=== PAGE 20 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com•Put-CallParity implies
+−S=−C+P−Ke−rT
+•Howtocreate asynthetic short position inPalm shares?
+1.short acalloption (August contract)
+2.longaputoption (August contract)
+3.short Ke−rTworth ofbonds
+•Theproceeds from thesynthetic short position is
+9.25−19.25+55×e−6.125%×5/12=$43.61/share .
+•Could oneusethesynthetic short position toarbitrage 
+Palm/Com price differential?
+•Theimplied stubvalue of3Com ispositive 68−43.61×1.5=2.59!
+•Equivalently , buying 13Com shares andshorting 1.5shares ofPalm 
+through August options would costyou2.59dollars. 20
+
+=== PAGE 21 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com•Put-CallParity implies
+S=C−P+Ke−rT
+•Howtocreate asynthetic longposition inPalm shares?
+1.longacalloption (August contract)
+2.short aputoption (August contract)
+3.longKe−rTworth ofbonds
+•Thecostforthesynthetic longposition is
+10.75−17.25 +55×e−6.125%×5/12=$47.11/share
+•ThePalm fanscould have bought Palm shares at$47.11inthe 
+options markets instead ofpaying $55.25 inthespotmarket.
+21
+
+=== PAGE 22 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.comOther Arbitrage Restrictions
+22 CUHK(SZ) 2025 -2026
+
+=== PAGE 23 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Arbitrage
+ Restrictions
+ for
+Call
+Options
+•It is often useful to understand just how expensive or inexpensive an option 
+can be. For European and American calls , these are the basic limits:
+ S≥CAmer≥CEur≥max[0,S−Ke−rT]
+•Suppose thatC>S.Howtoarbitrage?
+•Long thestock andshort thecall.
+•Suppose thatC<0.Howtoarbitrage?
+•Long thecall.
+•Suppose that C<S−Ke−rT.Howtoarbitrage?
+•Long thecall,short thestock andlongKe−rTbond.
+23 CUHK(SZ) 2025 -2026
+
+=== PAGE 24 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com•Example: Suppose that K=40,S=50,r=8%,andaEuropean 
+calloption with6-month maturity isvalued atC=8.
+Today AtExpiration
+ST<KST>K
+long1call
+short 1share 
+lend Ke−rT−C=−8
+S=50
+−Ke−rT=−39.3650ST−40
+−ST−ST
+40 40
+Total 2.635 40−ST   0
+•What ifthisoption isAmerican?
+24 CUHK(SZ) 2025 -2026
+
+=== PAGE 25 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Exercising
+ American
+ Calls
+•C>S−Kimplies thatitisnotoptimal toearly exercise an 
+American callwhich pays nodividend prior toexpiration.
+•Costofearly exercising:
+1.Paythestrike sooner andloseinterest.
+2.Forsake theprotection inthecallagainst thedown states when the 
+stock price fallsbelow thestrike atexpiration.
+•Benefit: none.
+•Ifweassume no early exerci se,thevalue ofacalloption can
+be decomposed as
+CEur =
+payoff from immediate exercis e save ofinterestS−K +     K−PV(K)+       PEur
+protection value
+25 CUHK(SZ) 2025 -2026
+
+=== PAGE 26 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com•What ifthestock paysdividend before option expiration?
+•Costofearly exercising:
+1.Paythestrike sooner andloseinterest.
+2.Forsake theprotection inthecall.
+•Benefit:
+1.Receive thedividend.
+26 CUHK(SZ) 2025 -2026
+
+=== PAGE 27 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com•Example: Suppose thatS=50,andr=8%.Thestock willpaya 
+one-dollar dividend tomorrow. Youareholding anAmerican 
+option withK=40andonemonth toexpire. Should you 
+exercise theoption now?
+•Payoff from early exercise now: $10.
+•Theoption value tomorrow after thedividend: $9.40 (thestock 
+price fallsto$49after thedividend).
+•Itmight beoptimal toearly exercise anAmerican callright 
+before adividend if thedividend islarge enough.
+27 CUHK(SZ) 2025 -2026
+
+=== PAGE 28 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Arbitrage
+ Restrictions
+ for
+Put
+Options
+•For European and American put options, these are the basic limits:
+K≥PAmer≥PEur≥max[0,Ke−rT−S]
+•Themost youcaneverearn from aputisK.
+•Theleast iszero.
+•AEuropean putismore valuable thanthepresent value ofthe strike
+plusashort position inthestock (Ke−rT−S).
+•Suppose thatP<Ke−rT−S.Howtoarbitrage?
+28 CUHK(SZ) 2025 -2026
+
+=== PAGE 29 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com•Example: Suppose that K=40,S=30,r=8%,andaEuropean 
+putoption with6-month maturity isvalued atP=8.
+Today AtExpiration
+ST<KST>K
+long1put
+long1share 
+borrow Ke−rT−P=−8
+−S=−30
+Ke−rT=39.36540−ST           0
+ ST       ST
+   −40        −40
+Total 1.365 0       ST−40
+•What ifthisoption isAmerican?
+29 CUHK(SZ) 2025 -2026
+
+=== PAGE 30 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Exercising
+ American
+ Puts
+•Assume that theunderlying stock does notpaydividend prior to 
+option expiration.
+•Costofearly exercising:
+1.Forsake theprotection intheputagainst thebadstates when the 
+stock price risesabove thestrike .
+•Benefit:
+1.Receive thestrike early andearn interest.
+•Thevalue ofaEuropean putcanbedecomposed as
+•Depending onthetradeoff, itcould beoptimal toearly exercise 
+anAmerican put.
+30
+ CUHK(SZ) 2025 -2026PEur=
+payoff from immediate exerci se loss ofinterestK − S +  PV(K)−K+       CEur
+protection value
+
+=== PAGE 31 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com•Example: Suppose thatS=30andr=8%.Consider an 
+American putoption with K=40and6month toexpiration.
+•Thepayoff from exercising now: $10.
+•Ifwecommit never toexercise early , theputbecomes European 
+anditsvalue is$9.77 from Black -Scholes model.
+•Thelossof interest is 40−40×e−8%×0.5=1.57.
+•Theprotect ionvalue, asanout-of-money call option withastrike 
+40, is1.34.
+•Thus, itmight beoptimal toexercise now.
+•Youcould alsochoose to exercise sometime later , butbefore the 
+expiration. Evaluating thispossibility requires aspecific model.
+31 CUHK(SZ) 2025 -2026
+
+=== PAGE 32 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com•What ifthestock paysdividend before option expiration?
+•Costofearly exercising:
+1.Forsake theprotection value intheput.
+2.Theputbecomes more valuable after adividend.
+•Benefit:
+1.Receive thestrike early andearn interest.
+32 CUHK(SZ) 2025 -2026
+
+=== PAGE 33 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.comExtra: Quiz
+33 CUHK(SZ) 2025 -2026
+
+=== PAGE 34 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Review Questions
+•1) Suppose we have an options contract for which the underlying asset is 
+a stock that pays a continuous dividend yield of δ. What is the 
+corresponding Put -Call Parity?
+•2) Suppose the exchange rate is 0.95 $/ €, the euro –denominated 
+continuously compounded interest rate is 4%, the dollar –denominated 
+continuously compounded interest rate is 6%, and the price of a 1 –year 
+0.93–strike European call on the euro is $0.0571. What is the price of a 
+0.93–strike European put?
+34 CUHK(SZ) 2025 -2026
+
+=== PAGE 35 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Review Questions
+•3) Using the prices below, verify whether put -call parity holds for the 
+December gold options on futures with a strike equal to $320. These options 
+expire in exactly ten weeks. Today, at the close, the gold futures price was 
+318.10 and the 3 -month T -Bill rate was 1.645%.
+35
+Oct Nov Dec Oct Nov Dec
+310 7 11.1 13.8 0 3 5.7
+315 2 8 11.3 0 4.9 8.2
+320 0 5.4 8 3 7.6 10.7
+325 0 4.2 6.7 8 11.1 13.5
+330 0 2.9 5.6 13 14.8 17.4
+335 0 2 4.7 18 18.8 21.5
+Calls 7,275 Puts 3,883
+Calls 159,767 Puts 71,205Estimated Volume Total: 13,000
+Volume for Thursday
+Open Interest for GOLD (CMX)
+100 troy ounces; $ per troy ounce
+Strike 
+PriceCalls Puts CUHK(SZ) 2025 -2026

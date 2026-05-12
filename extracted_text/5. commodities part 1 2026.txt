@@ -1,0 +1,299 @@
+=== PAGE 1 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+FIN4110: Options and
+Futures
+5. Commodities
+(Part 1)CUHK(SZ)
+Amy Yazhu Li
+1
+
+=== PAGE 2 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.comCommodity Carry Trades
+2 CUHK(SZ) 2025 -2026
+
+=== PAGE 3 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.comCommodity Futures Traded intheUS
+3 CUHK(SZ) 2025 -2026
+
+=== PAGE 4 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Commodity
+ Futures:
+ Examples
+•Futures prices forvarious commodities, Nov7,2025.Corn and 
+soybeans arefrom theCBOT andunleaded gasoline andgold 
+from NYMEX.
+Expiration Corn Soybeans Gasoline Crude OilGold
+Month ($0.01/bu) ($0.01/bu) ($/gallon) ($/barrel) ($/troy ounce)
+November — 1093.2 — — 3995.0
+December 428.6 — 1.9782 60.18 4015.9
+January — 1112.6 1.9107 60.02 4031.0
+February — — 1.8986 59.82 4049.5
+March 443.2 1122.0 1.9101 59.73 4050.4
+April — — 2.0902 59.72 4072.0
+May 451.4 1132.2 2.0833 59.78 —
+•Commodities aredifferent from financial assets such as stocks 
+andbonds inmany ways.
+•Butitisstillpossible tofitcommodity futures intotheformula
+Ft,T=Ste(r−δ)(T-t)
+4 CUHK(SZ) 2025 -2026
+
+=== PAGE 5 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Special
+ Characteristics
+ of
+Commodities
+•Carrying  Costs are the costs incurred for holding the 
+physical commodity in storage. M anycommodities have
+carrying costs associated withthem.
+•Forexample, carrying wheat involves warehousing, spoilage and 
+insurance costs.
+•These costs canvaryacross timeduetothings suchasthe 
+variation inthelevel ofinventories.
+•Assuming acontinuous costrateofk,thecashﬂows to a 
+cash-and-carry trade is
+cashﬂowattcashﬂowatT
+buythespot
+sellthefutures−Ptek(T−t)
+Ft,T
+Total −Ptek(T−t) Ft,T
+•Thus, theno-arbitrage futures price is
+Ft,T=Pte(r+k)(T−t)5 CUHK(SZ) 2025 -2026
+
+=== PAGE 6 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Special
+ Characteristics
+ of
+Commodities
+•Convenience Yield: Commodities can be beneficial to have in storage
+•Commodities such as corn and copper can help their holders to avoid 
+production shortage. 
+•Thevalue ofthese services varies across individuals andacross times
+oftheyear .
+•When pricing afuture onaconvenience asset, theconvenience 
+value canbetreated likeadividend.
+•Assuming thata commodity offers acontinuous convenience yield
+ofδ,theno-arbitrage futures price is
+Ft,T=Pte(r+k−δ)(T−t)
+•Calendar spread relationship:
+Ft,T2= Ft,T1e(r+k−δ)(T2−T1)
+6 CUHK(SZ) 2025 -2026
+
+=== PAGE 7 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.comCommodity Forward Curves
+7 CUHK(SZ) 2025 -2026
+
+=== PAGE 8 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Contango
+ and
+Backwardation
+•Iftheforward curve (that is,thecurve which plots futures prices 
+asafunction oftime todelivery) isupward -sloping, themarket 
+issaidto beincontango .
+•Thisimplies thattheconvenience yield islessthan thesumofthe 
+risk-freerateandcarrying costrate.
+•Iftheforward isdownward -sloping, themarket issaidtobein 
+backwardation .
+•Thisimplies thattheconvenience yield isgreater than thesumof 
+therisk-freerateandcarrying costrate.
+8 CUHK(SZ) 2025 -2026
+
+=== PAGE 9 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Crude
+ Oil
+•Oilisthebiggest commodity market, 40%ofGSCI
+•WTI(West T exas Intermediate grade) contracts onNYMEX
+•delivered atCushing, OK
+•Oildiffers indensity andsulfur content. WTI:38-40oAPIand0.3%S
+•Brent contracts onIPEandNYMEX.
+•Brent isoneoftheolder fields oftheUKContinental Shelf.
+•Brent: 38oAPIand1.6%S
+•Theprices ofWTIandBrent oilarewidely used asbenchmark for 
+prices ofoilwithdifferent grades andacross theworld.
+•Oilisrelatively easytotransport. Thespotmarket isintegrated 
+across theworld.
+•There arealsoseperate contracts traded onrefined oilproducts, 
+such asheating oil,gasoline, andjetfuel.
+9 CUHK(SZ) 2025 -2026
+
+=== PAGE 10 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.comCrude Oil
+10
+
+=== PAGE 11 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.comHeating Oil
+11
+
+=== PAGE 12 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Natural
+ Gas
+•Difficult totransport, andhighly seasonable .
+• NYMEX  contracts  for delivery  at Henry  Hub in Louisiana . Active  
+contracts  also on Kansas  City Board  of Trade  and International  
+Petroleum  Exchange  in London .
+12
+
+=== PAGE 13 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+The
+Grain
+ Markets
+•Active futures contracts areoffered onasetofgrains, feedfor 
+human andanimals.
+•Soybean complex
+•Soybeans, Soybean oil and Soybean meal
+•Wheat
+•Chicago wheat, Kansas wheat andMinneapolis wheat
+•They aretraded indifferent exchanges andarewheat grown in 
+different places.
+•Corn
+•Rice
+•Oats
+13
+
+=== PAGE 14 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.comWheat
+14
+
+=== PAGE 15 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.comSoybeans
+15
+
+=== PAGE 16 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.comTheLivestock Markets
+•LiveCattle
+•Feeder Cattle
+•Lean Hogs
+•PorkBellies
+16
+
+=== PAGE 17 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.comLiveCattle
+17
+
+=== PAGE 18 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.comLean Hogs
+18
+
+=== PAGE 19 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Soft
+Commodities
+•Tropics that grow primarily intropical andsubtropical regions
+•Coffee
+•Sugar
+•Cotton
+•Cocoa
+•Timber
+•Orange juice
+19
+
+=== PAGE 20 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.comCotton
+20
+
+=== PAGE 21 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.comCoffee
+21
+
+=== PAGE 22 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Metals
+•Precious metals: gold, silver , platinum, andpalladium
+•Industrial metals: copper , aluminum, lead, nickel, zinc,andtin
+•Active contracts onLondon Metal Exchange andNYMEX
+22
+
+=== PAGE 23 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.comCopper
+23
+
+=== PAGE 24 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.comGold
+24
+
+=== PAGE 25 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.comCommodity Market Equilibrium
+25 CUHK(SZ) 2025 -2026
+
+=== PAGE 26 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Theory
+ of 
+Storage,
+ Inventory,
+ and Convenience
+ Yield
+•What determines thespotmarket equilibrium? Kaldor (1939), 
+Working (1948), Brennan (1958), Telser (1958), Deaton and
+Laroque (1992)
+•Commodity supply anddemand ﬂuctuate over time.
+•Theimbalance directly affects spotprices.
+•Ifthere isexcess supply now ,speculators willstock upto 
+smooth prices andconsumption over time.
+•Theinventory level depends on expectation of future 
+supply/demand.
+•Thestorage costtends toincrease withinventory , i.e.,agreater 
+inventory accompanied byalarger forward slope, which is 
+commonly observed in practice.
+26 CUHK(SZ) 2025 -2026
+
+=== PAGE 27 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.comOilInventory and Storage Yield
+27 CUHK(SZ) 2025 -2026
+
+=== PAGE 28 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Theory
+ of
+Storage,
+ Inventory,
+ and
+Convenience
+ Yield
+(Cont’d)
+•Ifthere issupply shortage, onecannot short sellphysical 
+commodities, i.e.,spotprices canriserapidly.
+•Holding commodities gives protection against future shortage. The 
+protection value leads toconvenience yield.
+•Thelower theinventory , thehigher theprobability offuture 
+shortage, thusthegreater theconvenience yield.
+•Thelower theinventory , thegreater theimpact ofsupply/demand 
+ﬂuctuation onprices, i.e.,inventory isinversely correlated with 
+price volatility.
+•Asinventory isnegatively related toprice, price ispositively 
+correlated with price volatility.
+28 CUHK(SZ) 2025 -2026

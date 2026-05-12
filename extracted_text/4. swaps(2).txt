@@ -1,0 +1,538 @@
+=== PAGE 1 ===
+FIN4110: Options and
+Futures
+4. SwapsCUHK(SZ)
+Amy Yazhu Li
+1
+
+=== PAGE 2 ===
+Definition
+A swap is a derivative contract in which two parties agree to exchange 
+future cash flows or settlement obligations based on an underlying 
+asset or reference rate. A swap allows parties to hedge or transform 
+financial exposure from one form into another.
+2 CUHK(SZ) 2025 -2026
+
+=== PAGE 3 ===
+Commodity Swaps
+3 CUHK(SZ) 2025 -2026
+
+=== PAGE 4 ===
+C
+ommodi
+ ty
+S
+w
+aps
+•Suppose youare aproducer ofmethanol whopurchases natural 
+gas as an input. You plan to purchase 10,000 MMBtu’s of natural 
+gas every three months for one year starting on October 1st,2025
+(assume Oct 1st2025 is 3 months from now). Natural gas prices 
+can be highly volatile so you would like to lock in the prices for 
+thecoming year .Assume therisk-freerateis3.35%.
+•Youhave twoways tohedge theuncertainty:
+•Buyastrip offutures contracts.
+•Buyaswap.
+4 CUHK(SZ) 2025 -2026
+
+=== PAGE 5 ===
+Buy
+a
+Strip
+ of
+F
+utu
+r
+es
+C
+ont
+r
+acts
+•Theproducer could enter intoaseries offutures contracts, one 
+forevery month heplans topurchase natural gas.
+DATE Futures Price
+Oct2025
+Jan20263.142
+3.809
+Apr2026 3.482
+July2026 3.581
+•These fourcontracts allow theproducer to lockinapurchase 
+price forthecoming year .What isthetotal costlocked in?
+5 CUHK(SZ) 2025 -2026
+
+=== PAGE 6 ===
+Buy
+a
+S
+w
+ap
+•The producer could enter into an arrangement where he pays a 
+ﬁxed price for gas every three months over the next year . This is 
+referred toasaswap.
+•What should betheﬁxed price (ignoring credit risk)?
+6 CUHK(SZ) 2025 -2026
+
+=== PAGE 7 ===
+S
+w
+ap
+Set
+t
+l
+ement
+•Theswap could besettled through physical delivery ofthe 
+natural gas,orthecontract could becash settled.
+•If the contract is cash settled, a cash payment equal to the 
+difference between thespotprice andthefixed swap price is
+made.
+•Example:
+•If thespotprice onOctober 1st2025 is$3.20, what isthe
+payoff tothe producer?
+•What ifthespotprice onOctober 1st2025 is$3.80?
+7 CUHK(SZ) 2025 -2026
+
+=== PAGE 8 ===
+Hedging 
+ S
+w
+ap
+P
+ositions
+•Theriskofvariable natural gasprices hasbeen transferred from 
+the producer to the counter party . How does the counter party 
+hedge theriskassociated with theswap?
+•The natural wayto hedge would beforthecounter party to buy 
+a strip of futures to lock in a price for the natural gas he 
+committed todeliver .
+8 CUHK(SZ) 2025 -2026
+
+=== PAGE 9 ===
+Mar
+k
+et
+V
+a
+lue
+of
+the
+S
+w
+ap
+•When the producer and the counter party enter into the swap, 
+theswap ispriced sothat themarket value oftheswap iszero.
+•Suppose that onDecember 1st2025,futures curve becomes
+DATEFuturesPrice
+Jan2026 3.550
+Apr2026 3.300
+July2026 3.410
+•If theproducer wants to getoutofhisswap position, what 
+needs tobedone?
+9 CUHK(SZ) 2025 -2026
+
+=== PAGE 10 ===
+•The market value of a swap is zero at interception
+•Once the swap is struck, however, its market value will generally no 
+longer be zero
+•A buyer wishing to exit the swap could negotiate terms with the 
+original counterparty to eliminate the swap obligation or enter into 
+an offsetting swap with the counterparty offering the best price
+•The market value of the swap is the difference in the PV of payments 
+between the original and new swap rates
+10 CUHK(SZ) 2025 -2026
+
+=== PAGE 11 ===
+Currency Swaps
+11 CUHK(SZ) 2025 -2026
+
+=== PAGE 12 ===
+C
+ur
+r
+ency
+S
+w
+aps
+•Suppose a European ﬁrm has decided to issue debt in dollars 
+because the CFO thinks the dollar denominated debt market is 
+more liquid. The bond is a 10 million -dollar 4-year 3.35% coupon 
+bond. The ﬁrm’s revenues are in euros so the ﬁrm faces some 
+exchange rate risk. Assume the continuously compounded dollar 
+denominated interest rate is ln(1.0335)=3.3%, the euro 
+denominated interest rate is ln(1.043)=4.21% and the current 
+exchange rate is $.92/euro (which could be restated as1.087
+euros/$).
+•Because the ﬁrm’s revenues are in euros and the coupon 
+payments areindollars, the ﬁrmfaces some exchange raterisk, 
+i.e., the ﬁrm doesn’t know the euro cost of covering its coupon 
+andprincipal payments. Howcan this be hedge d?
+12 CUHK(SZ) 2025 -2026
+
+=== PAGE 13 ===
+•The ﬁrmcanenter intoaseries ofcurrency forwards, onefor 
+each ofthefouryears. What istheeurocostlocked in?
+•Theﬁrmcould enter intoaswap where theﬁrmmakes aﬁxed 
+setofeuro payments.
+•LetCdenotetheeurocoupon payments andPbetheprinci pal  
+payment made bytheEuropean ﬁrm.
+•What euro coupon andprincipal payments should theﬁrmbe 
+required tomake?
+13 CUHK(SZ) 2025 -2026
+
+=== PAGE 14 ===
+Interest Rate Futures and Swaps
+14 CUHK(SZ) 2025 -2026
+
+=== PAGE 15 ===
+Z
+e
+r
+o
+C
+oupon
+ Bonds
+•Deﬁne Pijastheprice inperiod ifor$100 received inperiod j.
+•Coupon paying bonds canbethought ofasportfolios ofzero-
+coupon bonds.
+•Example: A2-yearbond witha6%annual coupon andfacevalue 
+equal to100 canbethought ofasaportfolio containing
+1.0.06ofa1yearzero-coupon bond
+2.1.06ofa2yearzero-coupon bond
+•Price ofthe2-yearcoupon paying bond should be
+BondPrice =.06P01+1.06P02.
+15 CUHK(SZ) 2025 -2026
+
+=== PAGE 16 ===
+•The prices ofzero-coupon bonds canbeinferred from prices of 
+coupon bonds.
+•Example:
+Weobserve thefollowing coupon bond prices (with face value 100)
+1.1-year5%coupon bond: 100
+2.2-year6%coupon bond: 100
+3.3-year4%coupon bond: 98
+What are theprices of1-year ,2-year ,3-yearzerocoupon bonds?
+16 CUHK(SZ) 2025 -2026
+
+=== PAGE 17 ===
+•Ifyouinvest inazero-coupon bond youpayP0itoday and
+receive $100 in period i. The rate of return on that position 
+should be the risk -freerateoverthatperiod, thatis,
+100
+=er(0,t)tP0t
+Note thatr(0,t)istheannualized continuously compounded 
+risk-freerateovertheperiod 0tot.
+•Therefore, theprice ofthezerobond is
+P0t=100e−r(0,t)t
+orequivalently
+tr(0,t)=1ln(100 /P0,t)
+17 CUHK(SZ) 2025 -2026
+
+=== PAGE 18 ===
+F
+or
+w
+a
+r
+d
+P
+ri
+c
+es
+•Theforward prices canbecomputed from thezerocoupon bonds 
+using acash andcarry .
+•LetF0,i,j=forward price inperiod 0forafuture onazero
+coupon bond which matu resinperiod jwith deliveryinperiod i.
+•Suppose Iwant toprice aforward contract ona3-yearzero
+coupon bond with delivery intwo years (i.eIwant F0,2,5).
+18 CUHK(SZ) 2025 -2026
+
+=== PAGE 19 ===
+•Consider the following portfolio:
+today delivery
+buyspot(a5-yearzero)
+sellaforward−P05
+F0,2,5
+Total −P05 F0,2,5
+19
+ CUHK(SZ) 2025 -2026
+
+=== PAGE 20 ===
+LIBOR rates and SOFR
+ R
+a
+t
+es
+•LIBOR (London Interbank Offered Rate) was a benchmark interest rate 
+intended to reflect the rate at which major banks could borrow 
+unsecured funds from one another in the offshore U.S. dollar market. 
+For decades, it served as the dominant global reference rate for loans, 
+bonds, and derivatives.
+•Limitations of LIBOR became evident after the Global Financial Crisis, 
+as interbank lending activity declined and manipulation scandals 
+undermined confidence in the rate’s reliability and representativeness.
+•As a result, LIBOR began to be phased out from 2021 onward, and was 
+replaced by SOFR (Secured Overnight Financing Rate) as the primary 
+U.S. dollar benchmark.
+•SOFR is a transaction -based, overnight rate derived from the U.S. 
+Treasury repurchase (repo) market. Because it is secured by Treasury 
+collateral and based on high trading volumes, SOFR is considered more 
+robust and less susceptible to manipulation.
+20 CUHK(SZ) 2025 -2026
+
+=== PAGE 21 ===
+Determination of L
+ IBOR
+ R
+a
+t
+es
+•“Each day, ICE asks major global banks how much they would charge 
+other banks for short -term loans. The association takes out the 
+highest and lowest figures, then calculates the average from the 
+remaining numbers. This is known as the trimmed average. This 
+rate was posted each morning as the daily rate, so it's not a static 
+figure. Once the rates for each maturity and currency are 
+calculated and finalized, they are announced and published once a 
+day at around 11:55 a.m. London time by the ICE Benchmark 
+Administration (IBA). ” (-Intercontinental Exchange)
+21 CUHK(SZ) 2025 -2026
+
+=== PAGE 22 ===
+Determination of SOFR 
+ R
+a
+t
+es
+•“The Secured Overnight Financing Rate (SOFR) is a broad measure of 
+the cost of borrowing cash overnight collateralized by Treasury 
+securities. … The SOFR is calculated as a volume -weighted median 
+of transaction -level tri -party repo data collected from the Bank of 
+New York Mellon as well as GCF Repo transaction data and data on 
+bilateral Treasury repo transactions cleared through FICC's DVP 
+service, which are obtained from the U.S. Department of the 
+Treasury’s Office of Financial Research (OFR). Each business day, the 
+New York Fed publishes the SOFR on the New York Fed website at 
+approximately 8:00 a.m. ET.” ( -Federal Reserve Bank of New York)
+22 CUHK(SZ) 2025 -2026
+
+=== PAGE 23 ===
+CME 
+3
+-
+Month SOFR
+ F
+utu
+r
+es
+C
+ont
+r
+acts
+•SOFR futures areexchange -traded derivatives whose payoff isbased onthe
+annualized, business -daycompounded average ofovernight SOFR overaspecified
+reference quarter .
+•Contract notional :$1million .
+•Thecontract month identifies thestart ofthereference quarter , notthedate at
+which therateisdelivered .
+•Contracts arecash-settled after thereference quarter based ontherealized 3-
+month compounded SOFR rate.
+•Theexpiration futures price (i.e.thesettlement price) is:
+100−RSOFR
+where RSOFRistheannualized compounded SOFR (%)overthereference quarter .
+•Atexpiration thepayoff tothelongis:
+[100−RSOFR−F]×$2,500
+where Fisthefutures price atinitiation . 23 CUHK(SZ) 2025 -2026
+
+=== PAGE 24 ===
+•Example: Suppose today is 2 -28-2025 and a firm would like to lend $1 M for 3 
+months starting in June 2025, with the loan accruing interest at the realized 
+average SOFR rate over the three -month period. The firm aims to lock in the 
+lending rate using derivatives. The price of the June 2025 3 -month SOFR futures 
+contract is 96.53. 
+•If the firm enters a long position on this futures contract, it approximately locks 
+in an annualized three -month lending rate of 100-96.53 =3.47%.
+•Suppose therealized average SOFR rate over the June 2025 reference quarter is3.10%.
+•If theﬁrmenter edintothelongfutures position, theﬁrmreceives
+[(100− 3.10) −96.53 ]×2500=925
+•From the3-month lending, theyreceive interest equal to
+0.031 ×1/4×1,000,000 =7,750
+•Thenetpayment is$8,675 which results inan annualized return of approximately 3.47%.
+•What iftherealized average SOFR rateover the period is3.55%? 24 CUHK(SZ) 2025 -2026
+
+=== PAGE 25 ===
+In
+t
+e
+r
+est
+R
+a
+t
+e
+S
+w
+ap
+•Suppose A and B enter into a plain vanilla swap. Let A be the 
+ﬂoating rate payer and let B be the ﬁxed rate payer . B pays A cash
+ﬂows equal totheinterest atapre-speciﬁed ﬁxed rateona notional 
+principal for a pre-speciﬁed period. A pays B cash ﬂows equal to the 
+interest at a ﬂoating rate on the same notionalprincipal forthe
+same number ofperiods.
+•Deﬁne:
+•N= notionalprincipal
+•rfixed=ﬁxedrate
+•rfloat=ﬂoating rate
+•n= number ofpayment periods peryear
+•Each period:
+•Fixed rate payer receives anetpayment equal to
+N×(1/n)×(rfloat−rfixed)
+•Floating rate payer receives anetpayment equal to:
+N×(1/n)×(rfixed−rfloat)25 CUHK(SZ) 2025 -2026
+
+=== PAGE 26 ===
+•Example: Suppose A and B enter into a 2 -year interest rate swap on 
+December 17, 2025, with a notional principal of $10 million. Under 
+the agreement, Party A pays a fixed rate of 3.25%, while Party B 
+pays a floating rate equal to the 3 -month compounded SOFR set in 
+arrears. Payments are exchanged quarterly .
+26 CUHK(SZ) 2025 -2026
+
+=== PAGE 27 ===
+•Thecash ﬂowforapossible setofSOFR rates isgiven below (first year) .
+Date 3-month 
+SOFRFixed Payment  
+(B Pays)Floating Payment  
+(A Pays)Net 
+Payment to  
+the Fixed 
+Rate PayerNet Payment  
+to the 
+Floating Rate
+Payer
+3/18/2026 3.525 81,250 88,125 -6,875 6,875
+6/17/2026 3.32 81,250 83,000 -1,750 1,750
+9/16/2026 3.17 81,250 79,250 2,000 -2,000
+12/16/2026 3.12 81,250 78,000 3,250 -3,250
+27 CUHK(SZ) 2025 -2026
+
+=== PAGE 28 ===
+W
+h
+y
+U
+se
+In
+t
+e
+r
+est
+R
+a
+t
+e
+S
+w
+ap
+s
+?
+•Bmight beinterested inthistype ofswap ifhewanted tohedge an
+existing ﬂoating rateloan.
+•Suppose Bhasaﬂoating rateloanof$N.Every sixmonths B 
+makes aﬂoating ratepayment equal to
+N×1/2×rfloat.
+What swap position should hetake toeliminate theexposure to the
+ﬂoating rate?
+•If heistheﬁxed ratepayer intheswap, hewill receive
+N×1/2×(rfloat−rfixed)
+Therefore, hisnetpayment (loan payment lessswap revenue) is:
+(N×1/2×rfloat)−N×1/2×(rfloat−rfixed)=N×1/2×rfixed
+•Switching aﬁxed rateloantoaﬂoating rateloanisdone inan
+analogous way .
+28 CUHK(SZ) 2025 -2026
+
+=== PAGE 29 ===
+S
+w
+ap
+P
+ricing
+•The swap canbepriced (i.etheappropriate ﬁxed rateforthe 
+swap canbedetermined) byusing thefutures prices.
+•Suppose there isaSOFR swap (i.e.,ﬂoating rateisSOFR ) which
+makes payments every 3months.
+•Here, the floating leg rSOFRis the annualized daily 
+compounded SOFR (decimal form, i.e. rSOFR= RSOFR/100) over 
+the 3-month period, set in arrears.
+•The ﬂoating ratepayer ’s netrevenue from theswap every 3
+months (assuming every 3 months is 90 days) is:
+(1M)×(90/360)×(rfixed−rSOFR)
+29 CUHK(SZ) 2025 -2026
+
+=== PAGE 30 ===
+•T o hedge this position (that is, remove the exposure to the 
+ﬂoating rate) theﬂoating ratepayer cantakeashort position in 
+astrip of3-month SOFR futures.
+•Thenetrevenue from thestrip ofshort futures every 3months is:
+$2,500×[F0,t−100 +RSOFR]
+•Every 3months thetotal revenue from thetwopositions is:
+(1M)×(90/360)×(rfixed−rSOFR)
++ $2,500×[F0,t−100 +RSOFR]
+=2500 ×[F0,t−100(1 −rfixed)]
+30 CUHK(SZ) 2025 -2026
+
+=== PAGE 31 ===
+•Thisposition produces acertain cash ﬂowevery 3months .The
+initial costoftheposition iszero.Since there isnoriskandno
+capital required fortheposition (thestrip offutures andthe
+swap areboth ”free”), therateofreturn ontheposition should
+bezero.
+•Thisimplies that thepresent value ofthenetcash ﬂows should 
+be zero or else there is an arbitrage opportunity. This implies 
+thattheﬁxed rateontheswap must besuch that:
+•Rearranging terms, we get:
+31 CUHK(SZ) 2025 -2026σ𝑡=1𝑛2500 ×[F0,t−100(1 −rfixed)]e−r(0,t) ×t=0
+rfixed=σ𝑡=1𝑛(100−F0,t)e−r(0,t)×t
+100σ𝑡=1𝑛e−r(0,t)×t
+
+=== PAGE 32 ===
+Extra: Quiz
+32 CUHK(SZ) 2025 -2026
+
+=== PAGE 33 ===
+Review Questions
+•1) The yen -denominated interest rate is 1.5%, and the euro -denominated 
+interest rate is 4% (both continuously compounded annual rates). The 
+current exchange rate is 0.01 euro/yen (euro per yen).
+a. What is the two -year forward exchange rate expressed as yen per 
+euro?
+b. Suppose you are a dealer in the U.S. who acquires a two -year 
+forward obligation in which you will deliver 1 million euros and 
+receive an offsetting amount of yen at the forward rate you computed 
+in your answer to (a). What exact borrowing and lending transactions 
+(state the currency!) would you undertake today to fully eliminate 
+your exposure to future currency moves in both euro and yen?
+33 CUHK(SZ) 2025 -2026
+
+=== PAGE 34 ===
+Review Questions
+•2) Suppose that oil forward prices for 1 year, 2 years, and 3 years are 
+$20, $21, and $22. The 1 –year effective annual interest rate is 6.0%, the 
+2–year interest rate is 6.5%, and the 3 –year interest rate is 7.0%.
+a. What is the present value of the 3 -year oil swap?
+b. What is the present value of a 2 –year swap beginning in one year?
+(That is, the first swap settlement will be in 2 years and the second in
+3 years.) Furthermore, what is the fixed price under the swap?
+34 CUHK(SZ) 2025 -2026
+
+=== PAGE 35 ===
+Review Questions
+•3) When a known future cash outflow in a foreign currency is hedged by a 
+company using a forward contract, there is no foreign exchange risk. 
+When it is hedged using futures contracts, the daily settlement process 
+does leave the company exposed to some risk. Elaborate the nature of 
+this risk. In particular, consider if the company is better off using a 
+futures contract or forward contract when:
+•1.The value of the foreign currency falls rapidly during its time to 
+maturity
+•2.The value of the foreign currency rises rapidly during its time to 
+maturity
+35 CUHK(SZ) 2025 -2026

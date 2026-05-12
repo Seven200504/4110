@@ -1,0 +1,933 @@
+=== PAGE 1 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+FIN4110: Options and
+Futures
+8. Black -Scholes ModelCUHK(SZ)
+Amy Li
+1
+
+=== PAGE 2 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.comBlack-Scholes  Formula
+2 CUHK(SZ) 2025 -2026
+
+=== PAGE 3 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Black
+-
+Scholes
+ Option
+ Pricing
+ Formula
+•TheBlack -Scholes model isalimiting caseofthebinomial model.
+•Suppose an option expires in oneyearand suppose wemodel the stock
+price process asatwo-stepbinomial tree. Thisresults infour possible
+paths. Suppose each“path” isequally likely:
+u2S (2upswhich happens withprob. 1/4)
+uS
+S
+dSudS (1upand1down which happens with prob. ½)
+d2S (2downs which happens with prob. 1/4))
+Then, thecontinuously compounded return isequal toln(ST/S). 
+Thedistribution ofthereturn is
+x .5|
+|
+.25  | x x
+| 
+ln(d2) ln(ud) ln(u2)
+3 CUHK(SZ) 2025 -2026
+
+=== PAGE 4 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com•Suppose wemodel thestock price aschanging fourtimes prior
+to expiration andsuppose each”path” isequally likely:
+udS
+dS
+d2Su4S (1)
+u3dS (4)
+u2d2S (6)
+ud3S (4)
+d4S (1)
+Then, thedistribution ofthereturn is
+6/16 |||x
+4/16| x x
+|
+1/16 |x x
+ln(d4) ln(ud3)ln(u2d2)ln(u3d) ln(u4)
+4 CUHK(SZ) 2025 -2026
+
+=== PAGE 5 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com•Ingeneral, ifwemodel thestock price aschanging ntimes prior to
+(n−j)!j!expiration, there are2npossible paths andthere aren!   waysto
+havepaths withjupward jumps intheprice oftheunderlying asset.
+ 
+•Ifweletngetverylarge (i.e.infinite), thedistribution ofthe 
+continuously compounded returns becomes normally distributed.
+•Ifthecontinuously compounded return, ln(ST/S),isnormally  
+distributed, then ST,thestock price atexpiration, islognormally 
+distributed.
+•ST≥0(limited liability) andwith noupper bound.
+5 CUHK(SZ) 2025 -2026
+
+=== PAGE 6 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Model
+ Consistency
+•Suppose thatthecontinuously compounded return oftheunderlying asset
+hasanannual mean ofµandanannual variance ofσ2.
+•Assuming thedistribution ofreturns isstationary , consistency requires that
+theexpected return andvariance overonesteponthe
+n ntree(with nsteps) should beTµandTσ2,respectively . That is,the
+expected return andvariance overtheperiod isproportional to
+the length oftheperiod, T/n.
+•Canwematch these characteristics bychoosing uanddonthe
+tree?
+6 CUHK(SZ) 2025 -2026
+
+=== PAGE 7 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com•Letubethesizeoftheupward jump eachperiod, dbethesize
+of thedownward jump, andqbetheactual probability ofan
+upward jump.
+•Theexpected continuously compounded return onthetreeover
+one period is
+µ′ =qlnu+(1−q)lnd
+n Weneedtomatch thisnumber withTµ.
+•Thevariance ofthecontinuously compounded return onthe
+tree overoneperiod is
+σ′2=q[lnu−µ′]2+(1−q)[lnd−µ′]2
+nWeneedtomatch thisnumber withTσ2
+7 CUHK(SZ) 2025 -2026
+
+=== PAGE 8 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.comThe formulas  for u and d which  maintain  consistency  are:
+ln𝑢=𝑇
+𝑛𝜇+𝑇
+𝑛⋅1−𝑞
+𝑞𝜎
+ln𝑑=𝑇
+𝑛𝜇−𝑇
+𝑛⋅𝑞
+1−𝑞𝜎
+where
+•n=number ofperiods inthetree,
+•T=thetime toexpiration measured inyears,
+•σ=thestandard deviation ofthecontinuously compounded rate
+of return.
+•Theone-period gross risk-free return eachperiod is
+R=erT/n
+where  r is the annual  continuously  compounded  risk-free rate.
+8 CUHK(SZ) 2025 -2026
+
+=== PAGE 9 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Black
+-
+Scholes
+ Formula
+ for
+European
+ Call
+•Thebinomial formula foraEuropean callonanon-dividend paying 
+stock nperiods from expiration is:
+       𝐶=1
+𝑅𝑛σ𝑗=0𝑛𝑛!
+𝑗!𝑛−𝑗!𝑝𝑗1−𝑝𝑛−𝑗max0,𝑢𝑗𝑑𝑛−𝑗𝑆−𝐾
+•Using  the parameterization  of 𝑢, 𝑑, and 𝑅, we price  the option  
+as a discounted  expected  payoff  under  the risk-neutral  
+probability . As 𝑛→∞, the binomial  model  converges  to a 
+continuous -time limit,  yielding  the Black –Scholes  formula : 
+   𝐶=𝑆𝑁𝑑1−𝐾𝑒−𝑟𝑇𝑁𝑑2
+where   
+  𝑑1=1
+𝜎𝑇ln𝑆/𝐾+𝑟+𝜎2
+2𝑇
+  𝑑2=𝑑1−𝜎𝑇and
+9 CUHK(SZ) 2025 -2026
+
+=== PAGE 10 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+N
+(
+x
+)
+•N(x)isthecumulative normaldistribution function.
+−3 −2 −1 1 2 3 40
+−40.2
+0.10.4
+0.3
+0
+z(z)
+Area =0.6179
+z=0.3
+−3 −2 −1 1 2 3 40
+−40.6
+0.4
+0.21
+0.8
+0
+zStandard Normal Distribution, N(z) Standard Normal Density, (z)
+N(x)
+Height =N(.3) =0.6179
+z=0.3
+•N(x)canbecomputed by“NormSDist” function inExcel.
+10 CUHK(SZ) 2025 -2026
+
+=== PAGE 11 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com•TheBlack -Scholes formula
+C=SN(d1)−Ke−rTN(d2)
+hasthesame form as
+C=∆callS+Bcall
+where
+∆call
+Bcall= N(d1)
+=  −Ke−rTN(d2)
+11 CUHK(SZ) 2025 -2026
+
+=== PAGE 12 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Black
+-
+Scholes
+ Formula
+ for
+European
+ Put
+•Theprice ofaEuropean putoption onanon-dividend paying
+stock canbederived from theput-callparity:
+P=  C−S+Ke−rT
+=  Ke−rTN(−d2)−SN(−d1)
+•Thisformula alsohasaform similar tothebinomial one:
+P=∆putS+Bput
+where
+∆put
+Bput= −N(−d1)
+=  Ke−rTN(−d2)
+12 CUHK(SZ) 2025 -2026
+
+=== PAGE 13 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Using
+ Black
+-
+Scholes
+ Formula
+•Tocompute theBlack -Scholes formula, weneed
+1.S=current stock price
+2.K=strike price
+3.T=time tomaturity (inyears)
+4.r=annualized continuously compounded risk-freerate
+5.σ = annualized standard deviation of the continuously compounded 
+rateofreturn ontheunderlying asset
+•Example: S=$40,K=$50,T=0.5,r=10%,σ=30%.
+13 CUHK(SZ) 2025 -2026
+
+=== PAGE 14 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Black
+-
+Scholes
+ Formula
+ with
+ Dividend
+ Yield
+•Letδ bethecontin uousdividend yield oftheunderlying
+stock.
+𝐶=𝑆𝑒−𝛿𝑇𝑁𝑑1−𝐾𝑒−𝑟𝑇𝑁𝑑2
+𝑃=𝐾𝑒−𝑟𝑇𝑁−𝑑2−𝑆𝑒−𝛿𝑇𝑁−𝑑1
+where 
+𝑑1=1
+𝜎𝑇ln𝑆𝑒−𝛿𝑇/𝐾+𝑟+𝜎2
+2𝑇
+𝑑2=𝑑1−𝜎𝑇
+14 CUHK(SZ) 2025 -2026
+
+=== PAGE 15 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Black
+-
+Scholes
+ Formula
+ for
+Options
+ on
+Currencies
+•LetSbetheprice oftheforeign currency intermsofthedomestic 
+currency , rfbetheannualized continuously compounded foreign
+risk-freerate, andrdbetheannualized continuously compounded 
+domestic risk-freerate.
+𝐶=𝑆𝑒−𝑟𝑓𝑇𝑁𝑑1−𝐾𝑒−𝑟𝑑𝑇𝑁𝑑2
+𝑃=𝐾𝑒−𝑟𝑑𝑇𝑁−𝑑2−𝑆𝑒−𝑟𝑓𝑇𝑁−𝑑1
+where 
+𝑑1=1
+𝜎𝑇ln𝑆𝑒−𝑟𝑇𝑇/𝐾+𝑟𝑑+𝜎2
+2𝑇
+𝑑2=𝑑1−𝜎𝑇
+15 CUHK(SZ) 2025 -2026
+
+=== PAGE 16 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Black
+-
+Scholes
+ Formula
+  
+for Options on
+  
+Futures
+𝐶=𝑆𝑒−𝑟𝑇𝑁𝑑1−𝐾𝑒−𝑟𝑇𝑁𝑑2
+𝑃=𝐾𝑒−𝑟𝑇𝑁−𝑑2−𝑆𝑒−𝑟𝑇𝑁−𝑑1•For options written on a futures contract, we have:
+16 CUHK(SZ) 2025 -2026where S is the futures price (previously denoted as F), and
+𝑑1=1
+𝜎𝑇ln𝑆𝑒−𝑟𝑇/𝐾+𝑟+𝜎2
+2𝑇
+𝑑2=𝑑1−𝜎𝑇
+
+=== PAGE 17 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.comDelta hedging
+17 CUHK(SZ) 2025 -2026
+
+=== PAGE 18 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Delta
+•Call price vs.stock price
+CallPrice
+-1001020304050
+0.001 10 15 20 25 30 35 40 45 50 55 60 65 70 75 80
+StockPriceK=40
+T=.5
+r=.07
+volatility=.30
+18 CUHK(SZ) 2025 -2026
+
+=== PAGE 19 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com•Put price vs.stock price
+PutPrice
+30
+25
+20
+15
+10
+5
+0354045
+0 10 20 30 40 50 60 70 80
+StockPriceK =40  
+T=.5 
+r=.07
+volatility=.30
+90
+19 CUHK(SZ) 2025 -2026
+
+=== PAGE 20 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Delta
+ for
+a
+Call
+Option
+•Delta, denoted by∆,gives thesensitivity oftheoption price toa
+small change inthestock price.
+•Itisthenumber ofshares needed tomake asynthetic call.
+•Itisalsoameasure oftheriskiness ofanoption position.
+•Thedelta foracallonanon-dividend paying stock isequal to
+Δ𝑐𝑎𝑙𝑙=𝜕𝐶
+𝜕𝑆=𝑁𝑑1
+recall that
+•Thedelta ofacallisalways between 0and1.
+20 CUHK(SZ) 2025 -2026𝑑1=1
+𝜎𝑇ln𝑆/𝐾+𝑟+𝜎2
+2𝑇
+
+=== PAGE 21 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Delta
+ for
+a
+Put
+Option
+•Thedelta foraputonanon-dividend paying stock isequal to
+recall that
+•Thedelta ofaputisalways between 0and-1.
+21 CUHK(SZ) 2025 -2026𝑑1=1
+𝜎𝑇ln𝑆/𝐾+𝑟+𝜎2
+2𝑇Δ𝑝𝑢𝑡=𝜕𝑃
+𝜕𝑆=𝑁𝑑1−1
+
+=== PAGE 22 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.comDelta forPuts and Calls
+-0.6
+-0.8
+-1-0.2
+-0.40.6
+0.4
+0.2
+00.81
+0.001 10 15 20 25 30 35 40 45 50 55 60 65 70 75
+S t o c k P r i c eK=40
+T=.5
+r=.07
+volatility =.3 0CallDelta
+P u t D elta
+22 CUHK(SZ) 2025 -2026
+
+=== PAGE 23 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Delta
+ of
+a
+Portfolio
+•Thedelta ofastock is1.
+•Thedelta ofabond is0.
+•Thedelta ofaportfolio isthesumoftheindividual deltas:
+∆portfolio =σNi∆i
+where Niis the number of units of asset iand ∆iis the delta of 
+asset i.
+23 CUHK(SZ) 2025 -2026
+
+=== PAGE 24 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com•Example: Suppose that S= $40, r = 7%,σ = 30%.Ihave a position which
+consists of2longcallswithK=40,2short calls with K= 50, and 1 
+long share and short $40 in T-bills. Both options haveamaturity of6
+months.
+•What isthedelta oftheportfolio?
+24 CUHK(SZ) 2025 -2026
+
+=== PAGE 25 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Delta
+ Neutral
+•Traders areoften interested inadelta neutral position.  Thisisa 
+position where
+σNi ∆i = 0 
+•Thismeans that forasmall change inthestock price ineither 
+direction, thevalue oftheposition remains thesame.
+•Ahedged position isdelta neutral.
+25 CUHK(SZ) 2025 -2026
+
+=== PAGE 26 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Delta
+ Hedging
+•Example: Suppose that youwrite 1 European call with K  = 40 and 
+6months toexpiration. Thecurrent stock price is$40,r=7%,and 
+σ=30%.TheBlack-Scholes priceis4.05.
+•Theperfect hedge would involve buying anidentical call. You
+would havenoriskandthenetvalue oftheposition would always
+bezero.
+•Thedelta ofthecallis0.61. Howcanyoutrade stock to
+achieve delta neutral?
+nc∆call+ns∆S=−1×0.61+ns×1=0  
+weneed tochoose
+ns=0.61
+•Howdoesdelta hedging compare totheperfect hedge?
+26 CUHK(SZ) 2025 -2026
+
+=== PAGE 27 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com•Theinitial premium oftheposition is
+1×4.05−0.61×40=−20.35.
+That is,youpay$20.35upfront.
+•T o evaluate theeffect ofthehedge, consider a$1stock price change.
+•If the stock price risesto 41,the option value is4.68.If youclose outyourposition, you
+receive
+−1×4.68+0.61×41=20.33
+Thus, yournetprofit would be-20.35 +20.33 =-0.02.
+•Ifthestock price fallsto39,theoption value is3.47.Ifyou close outyour
+position, youreceive
+−1×3.47+0.61×39=20.34
+Thus, yournetprofit would be-20.35+20.34 =-0.01.
+•Thehedge isquite effective against a$1stock price change. 27 CUHK(SZ) 2025 -2026
+
+=== PAGE 28 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com•What ifthestock price changes by$5?
+•If the stock price risesto 45,the option value is7.59.If youclose outyour
+position, youreceive
+−1×7.59+0.61×45=19.86
+Thus, yournetprofit would be-20.35 +19.86 =-0.49.Ifyoudidn’t hedge, you
+would havealossequal to7.59-4.05=3.54.Hedging results in anapproxi mately 
+2.5%loss,while anunhedged position results inan87%loss.
+•Ifthestock price fallsto35,theoption value is1.63.Ifyou close out
+yourposition, youreceive
+−1×1.63+0.61×35=19.74
+Thus, yournetprofit would be-20.35+19.74 =-0.61.Ifyou didn’thedge,
+youwould haveagainequal to4.05-1.63=2.42. Hedging results inan
+approximately 3%loss,while anunhedged position results ina60%gain.
+28 CUHK(SZ) 2025 -2026
+
+=== PAGE 29 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com-10
+-20
+-30
+-40
+-5010
+0 20 40 60 80 100
+Stock Price
+29 CUHK(SZ) 2025 -2026
+
+=== PAGE 30 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com\
+20 40 60 80 100
+Stock Price
+30 CUHK(SZ) 2025 -2026
+
+=== PAGE 31 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com-2
+-3
+-4-135 37 39 41 43 45
+Stock Price
+31 CUHK(SZ) 2025 -2026
+
+=== PAGE 32 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+The
+Dynamics
+ of
+Delta
+ Hedging
+•Consider delta hedging ashort position inacallwithK=40, σ=30%,andr=7%.
+Days to Expiration 91 90 89 88 87
+Stock Price 40 39.50 42 42.50 40.50
+CallPrice 2.7295 2.4339 3.9720 4.3112 2.9568
+Delta .5759 .5422 .6980 .7257 .6072
+#ofCalls -100 -100 -100 -100 -100
+#ofShares 57.59 54.22 69.80 72.57 60.72
+Capital T ied  
+Up in the 
+Position57.59*40
+-
+2.7295*100
+= 2030.6554.22*39.50
+-
+2.4339*100
+= 
+1898.3069.80*42
+-
+3.9720*100
+= 2534.4072.57*42.50
+-
+4.3112*100
+= 
+2653.10560.72*40.50
+-
+2.9568*100
+= 2163.48
+Capital Gain  on Call Position*29.56 -153.81 -33.92 135.44
+Capital Gain
+ontheStock
+Position*-28.79 135.55 34.90 -145.14
+Interest Expense-.39 -.36 -.49 -.51
+Profit .38 -18.62 .49 -10.21
+Change in Stock Position-3.37 15.58 2.77 -11.8532 CUHK(SZ) 2025 -2026
+
+=== PAGE 33 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.comGamma
+33 CUHK(SZ) 2025 -2026
+
+=== PAGE 34 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Gamma
+•Gamma, denoted byΓ,gives thesensitivity ofthedelta toasmall
+∂Schange inthestockprice(i.e., Γ=∂∆).
+•Gamma canalsobeinterpreted asthe change  innumber of shares per 
+dollar change in the stock price needed to maintain adelta neutral 
+position.
+•Gamma changes with S,K,R,Tandσ.
+•Example: Suppose that the gamma is 0.05. This means that if the 
+stock price increases by$1,thedelta ofthecallincreases by
+0.05.
+•Ifyouwere hedging alongposition  inacallwith adelta of0.5,
+you would haveshorted 0.5shares.
+•If the stock price increases by$1,youwould needto increase your 
+short position bygamma shares (i.e.0.05) to maintain ahedged 
+position. Gamma measures howsensitive thehedge istochanges in 
+thestock price.
+34 CUHK(SZ) 2025 -2026
+
+=== PAGE 35 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com0.010.020.030.04
+0
+0 2 4 6 8 10121416182022242628303234363840424446485052545658606264666870
+StockPrice
+35 CUHK(SZ) 2025 -2026
+
+=== PAGE 36 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com•Thegamma ofanoption position ispositive ifthetangent linelies 
+below theoption value curve .Forexample, longcallsandputshave
+positive gammas.
+ 20
+30
+40
+50
+60
+70
+80
+StockPrice
+•Thegamma ofanoption position isnegative ifthetangent linelies 
+above theoption value curve .Forexample, short callsandputshave 
+negative gammas.
+36
+
+=== PAGE 37 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Gamma
+ of
+a
+Portfolio
+•Thegamma foraputisequal tothegamma foracall.
+•Therefore ifthegamma ofacallis0.05, thegamma ofan
+identical put (i.e.same K, same underlying asset andsame time 
+to expiration) isequal to0.05.
+•Thegamma ofastock is0.
+•Thegamma ofaT-Billis0.
+•Thegamma ofaportfolio isthesumoftheindividual gammas.
+The formula is
+Γportfolio =σNiΓi,
+where Niisthenumber ofunits ofasset iandΓiisthegamma of 
+theasset.
+37 CUHK(SZ) 2025 -2026
+
+=== PAGE 38 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.comDelta -Gamma hedging
+38 CUHK(SZ) 2025 -2026
+
+=== PAGE 39 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Delta
+ -
+Gamma
+ Hedging
+•Example: youwrite 1European callwithS=40,K=40,σ=30%,
+r=8%,T=91daysandδ=0.
+•Here is some information.
+40strike 45strikeSell40call,buy 
+1.2408 45calls
+Price 2.7847 1.3584 -1.0993
+Delta 0.5825 0.3285 -0.1749
+Gamma 0.0651 0.0524 0.0000
+Vega 0.0781 0.0831 0.0250
+Theta -0.0173 -0.0129 0.0013
+Rho 0.0513 0.0389 -0.0031
+•Howcould youmake yourposition both delta andgamma neutral?
+•Buy0.0651
+0.0524=1.240845-strike call;
+•Buy 0.1749 shares ofstocks.
+39 CUHK(SZ) 2025 -2026
+
+=== PAGE 40 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+40 CUHK(SZ) 2025 -2026
+
+=== PAGE 41 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.comTheta
+41 CUHK(SZ) 2025 -2026
+
+=== PAGE 42 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Theta
+-50510152025•Theta, denoted Θ,gives thesensitivity oftheoption price as
+the time toexpiration getsshorter .
+CallPrice as a Function  of the Stock Price and the Time to Expiration
+0.0001 5 10 15 20 25 30 35 40 45 50 55
+Stock  PriceK=40  
+r=.07
+volatility=.30
+T=3
+T=1
+T=.25
+T=0
+42 CUHK(SZ) 2025 -2026
+
+=== PAGE 43 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com•Thetheta ofacallisalways negative.  Thisisbecause asthetime to expiration
+grows shorter , bothtimevalue andoption -protection value decrease.
+CallTheta  as a Function  ofthe Stock  Price and Time to Expiration
+-0.016
+-0.018-0.014-0.012-0.006
+-0.008
+-0.01-0.002
+-0.0040.0 0 2
+0
+0.0001 5 10 15 20 25 30 35 40 45 50 55 60 65 70 75
+StockPriceK=40 
+r=.07
+volatility=.30
+T=.25T=1T=3
+43 CUHK(SZ) 2025 -2026
+
+=== PAGE 44 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.comPutPrice asaFunction oftheStock Price  andtheTime  toExpiration
+051035
+30
+25
+20
+154045
+0.0001 5        10 15 20 25 30 45 50 55 60 65 70 75S35tockPri4c0et=0t=3
+t=1
+t=.25K=40  r=.07
+volatility=.30
+44 CUHK(SZ) 2025 -2026
+
+=== PAGE 45 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com-0.01
+-0.012-0.008-0.006-0.004-0.0020.002
+00.0040.01
+0.008
+0.006
+0.0001 5 10 15 20 25 30 35 40 45 50 55 60 65 70 75
+StockPriceK=40
+r =.07
+volatility =.30
+T=.25T=1T=3
+45•The theta  of a put could  be either  positive  or negative.
+CUHK(SZ) 2025 -2026
+
+=== PAGE 46 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.comVega and Rho
+46 CUHK(SZ) 2025 -2026
+
+=== PAGE 47 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+V
+ega
+05101520•Vega gives thesensitivity oftheoption price toasmall change
+in thevolatility.  
+  
+       Call Price as a Function of S and Volatility
+20 25 30 45 50 55 60 35 40
+StockPriceK=40
+T=.5
+r=.07Volatility=. 7 0
+Volatility=.40
+Volatility=.10
+47 CUHK(SZ) 2025 -2026
+
+=== PAGE 48 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com0510152025
+20 50 55 60 35 40 45
+StockPriceK=40
+T=.5
+r=.07
+Volatility=.7
+Volatility=.4
+Volatilty=.1
+25 30
+Put Price as a Function of S and Volatility
+48 CUHK(SZ) 2025 -2026
+
+=== PAGE 49 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+49 CUHK(SZ) 2025 -2026
+
+=== PAGE 50 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.comRho
+•Rhogives thesensitivity oftheoption price tochanges in
+the interest rate.
+•Option prices arenotparticularly sensitive tochanges inthe
+interest rate.
+50 CUHK(SZ) 2025 -2026
+
+=== PAGE 51 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.comImplied Volatility
+51 CUHK(SZ) 2025 -2026
+
+=== PAGE 52 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Implied
+ Volatility
+•Ifyouknow C,S,T,andR,thenusing theBlack -Scholes formula 
+youcanback outanestimate ofthemarket’s assessment ofthe 
+volatility. Thisisknown astheimplied volatility.
+•Implied volatilities tendtovaryacross options withthesame 
+underlying asset.
+•Asyoucanseebylooking atthegraphs, option prices aremost
+sensitive tochanges involatility when theyare
+at-the-money . Therefore at-the-money options probably give
+the bestestimate oftheimplied volatility.
+52 CUHK(SZ) 2025 -2026
+
+=== PAGE 53 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Volatility
+ Smile
+ (Smirk)
+ in
+S&P
+500
+Options
+•B-Sunderprices out-of-the-money puts(andthus, in-the-money calls).
+•B-Soverprices out-of-the-money calls(andthusin-the-money puts).
+53 CUHK(SZ) 2025 -2026
+
+=== PAGE 54 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+54
+
+=== PAGE 55 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com55 CUHK(SZ) 2025 -2026
+ Source: Springer Nature LinkIV Curves During COVID -19 Pandemic
+
+=== PAGE 56 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.comUnderstanding Market Prices
+56 CUHK(SZ) 2025 -2026
+
+=== PAGE 57 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Understanding
+ Market
+ Prices
+•B-Smodel makes anumber ofrestrictive assumptions which may 
+notbeconsistent withreality .
+•Violations ofthese assumptions mayaccount forthese biases.
+•Wewant todevelop intuition forhowthese deviations from B-S 
+assumptions impact theresulting B-Sprices.
+•Bybetter understanding thereasons behind themispricing, wecan 
+getabetter understanding ofhowoptions arepriced inreality .
+•Frontier ofresearch inoption pricing istodevelop structural models 
+tofitandpredict these smirk patterns.
+•These newtechniques areusedbyWallStreet firms tospeculate on 
+mis-pricings.
+57 CUHK(SZ) 2025 -2026
+
+=== PAGE 58 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com•Transaction costs (imperfect replications). Maynotbeableto 
+trade continuously , non-infinite divisibility ofshares.
+-TheGreeks (managing option risk)thatwediscussed 
+intheprevious lecture iswhat istypically usedto
+deal withtransaction costs which limit continuous 
+rebalancing.
+58 CUHK(SZ) 2025 -2026
+
+=== PAGE 59 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com•Stochastic risk-freerateordifference between lending andborrowing rates.
+-Notabigissue since options prices arenotextremely 
+sensitive tointerest rates.
+-Ingeneral, interest rates areobservable atanypoint, and
+wecangetreasonably good forecasts forinterest rates over
+thelifeoftheoption.
+-Ifstochastic, we canjustusetheaverage ofinterest rates 
+overthelifeofthecontract.
+59 CUHK(SZ) 2025 -2026
+
+=== PAGE 60 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com•Violations oflognormality ofstock prices.
+-News events, takeovers, financial crises, etc.can cause sudden
+jumps insecurity prices. Jumps imply fatter tailsthanthe
+basic lognormal model.
+-Volatility ischanging overtime. Stochastic volatility canhave
+complex effects ontheterminal distribution ofthestock price.
+60 CUHK(SZ) 2025 -2026
+
+=== PAGE 61 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.comExtra: Quiz
+61 CUHK(SZ) 2025 -2026
+
+=== PAGE 62 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Review Questions
+•1. Show that the Black –Scholes formulas for call and put options satisfy 
+the put –call parity (C + Ke−rT = P + S).
+•2. Suppose today is July 1 and that you own the S&P 500 and the current 
+price is 390. You have achieved large gains over the past six months which 
+you would like to lock in through the end of the year. Suppose the 
+dividend yield on the S&P 500 is 3.3%, the volatility is 15% and the 
+interest rate is 7%. What is the cost of putting a 370 floor on the 
+December 31 value of your portfolio?
+•A. $6.55
+•B. $5.89
+•C. $3.39
+•D. $9.20
+62 CUHK(SZ) 2025 -2026
+
+=== PAGE 63 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Review Questions
+•3. Suppose you bought two options with the same underlying stock. S=50, 
+strike price K=50, and expiration date T=1, but one is a European call 
+option, and the other is a European put option.
+•a) For each of the Greek letters (Delta, Gamma, Theta, Vega), please state 
+whether it is positive or negative, or it can be either positive or negative for 
+the call option.
+•b) For each of the Greek letters (Delta, Gamma, Theta, Vega), please state 
+whether it is positive or negative, or it can be either positive or negative for 
+the put option.
+•c) If the stock price decreases by 30%, how will the Greek letters (Delta, 
+Gamma, Theta, Vega) of the call option respond (increase or decrease or 
+unclear)?
+•d) If the stock price decreases by 30%, how will the Greek letters (Delta, 
+Gamma, Theta, Vega) of the put option respond (increase or decrease or 
+unclear)?
+63 CUHK(SZ) 2025 -2026
+
+=== PAGE 64 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Review Questions
+•4. Do you agree with the following statements (True or False)? Please 
+provide a brief explanation of less than three lines for each of the following 
+sub-questions. Make the usual assumption of frictionless markets. 
+•a. Under the assumptions of the Black –Scholes model, options on the same 
+underlying asset with the same maturity must have the same implied 
+volatility across all strike prices.
+•b. When interest rates are negative, it is dominated to exercise an American 
+put option on a stock until maturity. 
+•c. The delta of a long position of any option is positive. 
+64 CUHK(SZ) 2025 -2026

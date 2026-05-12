@@ -1,0 +1,688 @@
+=== PAGE 1 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+FIN4110: Options and
+Futures
+2. BasicsCUHK(SZ)
+Amy Yazhu Li
+1
+
+=== PAGE 2 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.comForwards and Futures
+2 CUHK(SZ) 2025 -2026
+
+=== PAGE 3 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+F
+or
+w
+a
+r
+d
+C
+ont
+r
+acts
+•Aforward contract isanagreement between two parties forthe 
+deferred delivery ofanasset.
+•Thecontract speciﬁes
+1.thequantity andtypeofasset
+2.delivery timeandplace
+3.price
+•Both thebuyer andtheseller are obligated to thecarry outthe 
+transaction.
+•Terminology:
+•If youhave agreed to bethebuyer , youare saidto belong.
+•If youhave agreed to betheseller , yourare saidto beshort.
+3 CUHK(SZ) 2025 -2026
+
+=== PAGE 4 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+An
+E
+x
+amp
+l
+e
+•On September 10, two parties enter into a forward contract for 
+the delivery of 100 ounces of gold on December 1st at $450 per 
+ounce.
+Price Increase Price Decrease
+Dec1Spot Price $460 $430
+Long Profit $10 -$20
+Short Profit -$10 $20
+•The long:
+•locks in a purchase price of $450
+•makes  a proﬁt  if the spot price is above  $450
+•takes  a loss if the spot price is below  $450
+•The short :
+•locks in a selling  price of $450
+•makes  a proﬁt  if the spot price is below  $450
+•takes  a loss if the spot price is above  $450
+4 CUHK(SZ) 2025 -2026
+
+=== PAGE 5 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+P
+r
+oﬁt
+Di
+a
+g
+r
+am
+200
+150
+100
+50
+0
+-50300 325  350  375  400  425  450  475  500  525  550  575  600
+-100
+-150
+-200
+Spot PriceProfitProfit onaShort Position
+Profit onaLong Position
+5 CUHK(SZ) 2025 -2026
+
+=== PAGE 6 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+F
+utu
+r
+es
+C
+ont
+r
+acts
+•Afuture isanexchange traded forward contract.
+•Exchange trading affects acontract inthree ways:
+1.The contract is standardized. This increases liquidity but the 
+contract isnottailored toindividual needs.
+2.Margins arerequired.
+When a trader enters into a futures contract, the Clearing Corporation 
+requires that the trader put up an initial margin . Thisamount depends
+upon thecontract andwhether the trader isahedger oraspeculator. If the 
+balance inthe margin account fallsbelow apre-speciﬁed amount referred
+toasthemaintenance margin ,the trader receives amargin call. The margin 
+account balance must be brought back to the initial level, or the position 
+will be closed out by the Clearing Corporation.
+3.The contracts are marked -to-market. Thismeans thatgains and losses
+arerealized every day .
+6 CUHK(SZ) 2025 -2026
+
+=== PAGE 7 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.comAnExample
+•Suppose abuyer andaseller enter intoafutures contract on
+July 1stfor 5000 bushels of wheat to be delivered on July 5th at 
+$1/bushel. Suppose theinitial margin is$1500 andthe
+maintenance margin is$1200.
+7 CUHK(SZ) 2025 -2026
+
+=== PAGE 8 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.comMargin Account
+Change Balance
+Date Transaction Ft,T Buyer Seller Buyer Seller
+7-1 Contract initiated.  The buyer and the 
+seller deposit the money in their
+margin accounts.1.00 1500 1500 1500 1500
+7-2 a.Price rises by.10,buyer gains 
+(5000)(.10) andseller loses
+(5000)(.10). $500 is transferred from the 
+sellers margin account to the buyer's 
+margin account.
+b.Seller's account balance falls below
+$1200, so $500 must be deposited into the 
+margin account. If not the Clearing 
+Corporation liquidates the seller's position
+bybuying anoffsetting contract
+withFt,T=1.10.1.10 +500 -500
++5002000 1000
+1500
+7-3 Price falls by .05, and the buyer loses 
+(.05)(5000) andseller gains (.05)(5000).
+$250 istransferred from thebuyers 
+account totheseller's account.1.05 -250 +250 1750 1750
+7-4 a.Price falls by.15,andthebuyer loses 
+(.15)(5000) andseller gains (.15)(5000).
+$750 istransferred from thebuyer's 
+account totheseller's account.
+b.Buyer's margin account falls below the 
+maintenance margin, so $500 must be 
+deposited into the margin account or the 
+buyer's position willbeliquidated..90 -750
++500+750 1000
+15002500
+7-5 Price rises by .05, buyer gains by 
+(.05)(5000) and the seller loses 
+(.05)(5000). $250 is transferred from the 
+seller's account to the buyer's account..95 +250 -250 1750 2250
+7-5 Thecontract issettled at$.95. The 
+buyer pays $4750 to the seller and 
+receives  5000 bushels ofwheat.-4750 +4750
+Netcash flow excluding margin payments -5000 5000
+Netmargin payments 2000 2000 8 CUHK(SZ) 2025 -2026
+
+=== PAGE 9 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com•Even though the buyer paid $4750 at delivery , the net payment 
+(excluding margin payments) made bythebuyer overthelife of 
+the contract was $5000, the amount that was initially agreed 
+upon.
+•Isafutures contract equivalent to aforward?
+•Yes,ifinterestratewerenotrandom. (Appendix 5.B in handbook )
+•Butthe effect caused by random interest rate is usually small, 
+especially for short-term contracts. Thus, we ignore this difference 
+most ofthetime.
+9 CUHK(SZ) 2025 -2026
+
+=== PAGE 10 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.comOptions
+10 CUHK(SZ) 2025 -2026
+
+=== PAGE 11 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Option
+ C
+ont
+r
+acts
+•A European call option is a contract which gives its owner (the buyer) 
+the right, but not the obligation, to buy a pre-speciﬁed piece ofproperty
+(underlying asset) at apre-speciﬁed price (the exercise price or strike 
+price) on a pre-speciﬁed day (expiration day).
+•A European put option is a contract which gives its owner (the buyer) 
+the right, but not the obligation, to sell a pre-speciﬁed piece ofproperty
+(underlying asset) atapre-speciﬁed price (the exercise price or strike 
+price) on a pre-speciﬁed day (expiration day).
+•AnAmerican Option islike aEuropean option except itcanbe 
+exercised anytimeprior toexpiration.
+11 CUHK(SZ) 2025 -2026
+
+=== PAGE 12 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com•Notation:
+•C=CallPriceorPremium
+•P=PutPriceorPremium
+•S=PriceoftheUnder lyingAsset
+•T=Expiration Date
+•K = Strike Price orExercise Price
+12 CUHK(SZ) 2025 -2026
+
+=== PAGE 13 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+A
+C
+a
+ll
+Option
+•Suppose onJune1youbuyaEuropean call onIBMstock which 
+expires onSeptember 24with K=40.
+•If theprice ofIBMis$45onSeptember 24,what should youdo?
+•What istheproﬁt atexpiration?
+•If theprice ofIBMis$35 on September 24,what should youdo?
+•What istheproﬁt atexpiration?
+13 CUHK(SZ) 2025 -2026
+
+=== PAGE 14 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com•Ingeneral:
+•Exercise(i.e.,buy)when ST≥K
+•Donothing when ST<K
+•Thisimplies thatthevalue ofthecall at expiration is
+CT= ST−KifST≥K
+= 0 otherwise
+•Thiscanberewritten as
+CT =max[0,ST−K]
+•Note:
+•when ST>K,wesay thecallisin-the-money;
+•when ST=K,wesay thecallisat-the-money;
+•when ST<K,wesay thecallisout-of-the-money.14 CUHK(SZ) 2025 -2026
+
+=== PAGE 15 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+A
+P
+ut
+Option
+•Suppose onJune 1youbuyaEuropean putonIBMstock which 
+expires onSeptember 24with K=40.
+•If theprice ofIBMis$45onSeptember 24,what should youdo?
+•What istheproﬁt atexpiration?
+•If theprice ofIBMis$35 onSeptember 24,what should youdo?
+•What istheproﬁt atexpiration?
+15 CUHK(SZ) 2025 -2026
+
+=== PAGE 16 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com•Ingeneral:
+•Exercise(i.e.,sell)when ST≤K
+•Donothing when ST>K
+•Thisimplies thatthevalue oftheputat expiration is
+PT= K−STifST≤K
+= 0 otherwise
+•Thiscanberewritten as
+PT =max[0,K−ST]
+•Note:
+•when ST<K,wesay theputisin-the-money;
+•when ST=K,wesay theputisat-the-money;
+•when ST>K,wesaytheputisout-of-the-money .16 CUHK(SZ) 2025 -2026
+
+=== PAGE 17 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Comparison
+ Between
+ Options
+ and
+Futures
+•Consider afutures contract onastock withafutures price,
+Ft,T=$40/share
+•Theproﬁt onalongfutureattimeTisST−40
+•Consider acall withK=$40andinitial costC=$2.78.
+•Thepayoff at expiration onalongposition inonecallis
+max[0,ST−40]
+Payoff toaLong CallvsaLong Future
+-20
+-30
+-40
+-5060
+50
+40
+30
+20
+10
+0
+-100 20 40 60 80 100
+Stock Price atExpirationLongFutureLongCall
+17 CUHK(SZ) 2025 -2026
+
+=== PAGE 18 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+P
+r
+oﬁt
+on
+a
+L
+ong
+C
+a
+ll
+v
+s
+a
+L
+ong
+F
+utu
+r
+es
+Proﬁts v .s.payoffs
+40
+30
+20
+10
+0
+-100
+-20
+-30
+-4020 40 60 80 100
+Stock Price atExpirationLongFutureLongCall
+The payoff at expiration is the dollar amount the investor receives at 
+expiration from following the option strategy. The profit at expiration is 
+the payoff, minus the cost of the setting up the strategy.
+18 CUHK(SZ) 2025 -2026
+
+=== PAGE 19 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+P
+r
+oﬁt
+on
+a
+Short
+ C
+a
+ll
+v
+s
+a
+Short
+ F
+utu
+r
+es
+40
+30
+20
+10
+0
+-100
+-20
+-30
+-4020 30 40 50 60 70 80Short Future
+10
+Short Call
+Stock Price atExpiration
+19 CUHK(SZ) 2025 -2026
+
+=== PAGE 20 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+P
+a
+yoff
+on
+a
+L
+ong
+P
+ut
+v
+s
+a
+Short
+ F
+utu
+r
+es
+•Consider aputwith K=$40andinitial costP=$1.99.
+40
+30
+20
+10
+0
+-100
+-20
+-30
+-4010 20 30 40 50 60 70 80
+Stock Price atExpirationLong Put
+Short Future
+20 CUHK(SZ) 2025 -2026
+
+=== PAGE 21 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+P
+ayoff
+ on
+a
+Short
+ P
+ut
+v
+s
+a
+L
+ong
+F
+utu
+r
+es
+40
+30
+20
+10
+0
+-100
+-20
+-30
+-4010 20 30 40 50 60 70 80
+StockPriceatExpirationShortPutLongFuture
+21 CUHK(SZ) 2025 -2026
+
+=== PAGE 22 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.comHedging with Derivatives
+22 CUHK(SZ) 2025 -2026
+
+=== PAGE 23 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Hedging 
+ Short
+ Exposu
+ r
+es
+•Suppose I am a producer of a chemical which uses natural gas 
+asaninput andmy”break -even” costfornatural gasis$2.00 per 
+MMBtu (i.e., if the cost of gas is above $2.00 per MMBtu, I lose 
+moneyandifitisbelow$2.00,Imakemoney.)Graphicallymy  
+exposure looks likethis:
+•Note that my underlying  exposure  is short.  That is, I like low 
+prices  and dislike  high prices.
+23 CUHK(SZ) 2025 -2026
+
+=== PAGE 24 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com•A Long  Future can be used to hedge the exposure:
+•Suppose the futures price is $1.90 per MMBtu. I could go long a natural  gas future and 
+lock-in a buying  price of $1.90 per MMBtu.
+•One of the disadvantages of this position is that in order to eliminate  the exposure  
+to prices  above  $1.90,  I also eliminate the ability  to beneﬁt  from prices  which  are 
+below  $1.90.
+24
+ CUHK(SZ) 2025 -2026
+
+=== PAGE 25 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com•Isthere awaytogettheprotection from price increases andstill 
+beneﬁt from price declines?
+•Buyacap.Acapisjustacalloption.
+•Suppose Ibuyacalloption onnatural gaswith astrike price of
+$2.10. Each option contract isfor10,000 MMbtu’s. Thecallprice per 
+MMBtu is0. 12.
+0
+1.5
+-0.51.75 2.25 2.7
+-1
+-1.5Payff
+•Notice thatthecostofgasiscapped at $2.10/MMBtu andthe“all in”
+costofgasiscapped at $2.22.25
+ CUHK(SZ) 2025 -2026
+
+=== PAGE 26 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com•Suppose  that I like the downside  protection  that I get from the 
+cap, but I ﬁnd that the cap is expensive.  What  can I do?
+•There areseveral possibilities:
+1.Raise the strike price on the call. This lowers the cost of the call 
+butprovides lessdownside insurance (yougetwhat youpayfor).
+2.Sell off some of the potential gains which would occur if the price 
+of gas was low . T o do this, you sell a natural gas put. Buying a call 
+and simultaneously selling a put is referred to as a collar . The 
+revenue from selling theputoffsets some ofthecostofbuying the 
+call.Nowthere isboth acapandaﬂoor onthecostofnatural gas.
+•Let’s incorporate this collar to the example: Suppose I sell 
+a put option on natural gas with a strike price of $1.80. 
+Each option contract is for 10,000 MMbtu’s . The put price 
+per MMBtu is 0.065.
+26 CUHK(SZ) 2025 -2026
+
+=== PAGE 27 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Natural Gas Hedge with aCollar
+-1
+-1.5-0.501
+0.5
+1.25 1.75 2.25 2.75
+Spot Price ofNatural GasPayoffExposure
+call  
+put
+netpayoff forthecollar
+27 CUHK(SZ) 2025 -2026
+
+=== PAGE 28 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com•There areseveral things tonote about thisposition:
+1.Yourposition hasa2.10capanda1.80ﬂoor.Thecostof this
+position is.055.
+2.Thehighest all-incostofnatural gasis2.10+.055 =2.155. Thiswillbe 
+the cost when the spot price of natural gas is 2.10 or higher . Your 
+proﬁt in this case will be -.155.The lowest all-in cost of natural gas 
+is 1.80+.055 = 1.855. You will pay this price if the spot price of 
+natural gasis1.80orlower . Yourproﬁt inthiscasewillbe.145.
+3.Youhave some exposure tomarket prices when thespotprice is 
+between 1.80and2.10.
+4.If you wanted to make the collar less expensive you could raise 
+theﬂoor (i.e.,sell-offmore ofthegains) orraise thecap(i.e.,buy 
+lessinsurance).
+28 CUHK(SZ) 2025 -2026
+
+=== PAGE 29 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.comSpeculative Positions
+29 CUHK(SZ) 2025 -2026
+
+=== PAGE 30 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+V
+erti
+c
+a
+l
+Sp
+r
+e
+ad
+•Aposition involving options which have thesame expiration 
+datebutdifferent exercise prices.
+•Example: Bullish Vertical Spread
+•Buy1callwithK=40
+•Write1callwithK=60
+•Suppose C(40)=$2.78andC(60) =$.011.
+•What istheproﬁt diagram?
+30 CUHK(SZ) 2025 -2026
+
+=== PAGE 31 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com•Example: Butterﬂy Vertical Spread
+•Buy1callwithK=40
+•Write2callswithK=50
+•Buy1callwithK=60
+•Suppose C(40)=$2.78, C(50)=$.267 andC(60)=$.011.
+•What istheproﬁt diagram?
+31 CUHK(SZ) 2025 -2026
+
+=== PAGE 32 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.comCorporate Finance Applications
+32
+
+=== PAGE 33 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+W
+or
+l
+d
+C
+o
+m
+’
+s
+Of
+f
+er
+f
+or
+M
+CI
+•WorldCom’s offer for MCI depended on the 20-day average of 
+thehighandlowprices ofWorldCom stock prior to theclosing 
+ofthedeal.
+1.If the average price was less than $29/share: MCI shareholders 
+would receive 1.7586 (= 51/29) shares for each share of MCI. The 
+value of this would be (1.7586 * share price). The value is always 
+lower than $51andthelower thestock price thelower thevalue.
+2.If theaverage price ofWorldCom stock wasbetween $29and$41: 
+MCI shareholders would receive shares worth $51 for each MCI 
+share.
+3.If theaverage price isgreater than $41/share: MCIshareholders 
+would receive 1.2439 (=51/41) shares foreach share ofMCI.The 
+value ofthiswould be(1.2439 *share price).
+33
+
+=== PAGE 34 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+34
+
+=== PAGE 35 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com•Howdowevalue theWorldCom’s offer?
+•Thisoffer isequivalent toWorldCom giving theMCIshareholders 
+thefollowing portfolio:
+•1.2439longputswithK=41
+•1.7586short putswithK=29
+•1.2439sharesofWorldComStock
+•Using theBlack -Scholes option pricing formula (willbe 
+introduce dlater thissemester) wecancompute thevalue ofthe
+deal.
+•IfWorldCom stock was trading:
+•at$35.00/share, theoffer wasworth $39.58/share
+•at$38.00/share, theoffer wasworth $42.01/share
+•at$48.50/share, theoffer wasworth $51.00/share
+35
+
+=== PAGE 36 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.comThere are alternative ways to replicate the payoff diagram below 
+using different portfolios.
+36
+
+=== PAGE 37 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.comExtra: Quiz
+37 CUHK(SZ) 2025 -2026
+
+=== PAGE 38 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Review Questions
+•1) The spot price of the market index is $900. A 3 -month forward contract on 
+this index is priced at $930. What is the profit or loss to a short position if 
+the spot price of the market index rises to $920 by the expiration date?
+•A) $20 gain
+•B) $20 loss
+•C) $10 gain
+•D) $10 loss
+•2) The spot price of the market index is $900. After 3 months, the market 
+index is priced at $920. An investor has a long call option on the index at a 
+strike price of $930. After 3 months, what is the investor's profit or loss?
+•A) $10 loss
+•B) $0
+•C) $10 gain
+•D) $20 gain
+38 CUHK(SZ) 2025 -2026
+
+=== PAGE 39 ===
+This presentation uses a free template provided by FPPT.com
+www.free -power -point -templates.com
+Review Questions
+•3) All of the positions listed will benefit from a price decline, 
+except:
+•A) Short put
+•B) Long put
+•C) Short call
+•D) Short stock
+•4) Explain how a negative correlation between agricultural 
+production and commodity prices creates a natural hedge.
+•5) Why would a manufacturer elect to use a long call strategy 
+instead of a forward contract to hedge the risk associated with 
+variable costs?39 CUHK(SZ) 2025 -2026

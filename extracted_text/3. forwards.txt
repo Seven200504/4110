@@ -1,0 +1,671 @@
+=== PAGE 1 ===
+FIN4110: Options and
+Futures
+3. ForwardsCUHK(SZ)
+Amy Yazhu Li
+1
+
+=== PAGE 2 ===
+Pricing Forward Contracts
+2 CUHK(SZ) 2025 -2026
+
+=== PAGE 3 ===
+Dif
+f
+e
+r
+ent
+W
+a
+y
+s
+to
+Buy
+a
+S
+t
+ock
+•Suppose that, at time t, you want to own IBM stock at 
+time T . Howcanyouestablish such apositio n?Weﬁrst
+assume thatthe stock does notpayanydividend.
+1.Outright purchase.
+2.T akealongposition inaforward contract, which expires
+atTand hasaforward price ofFt,T.
+Description Payment attPayment atT
+Outright purchase
+ForwardSt
+00
+Ft,T
+•What isthefairforward price tomake youindifferent
+between these twoalternatives?
+3 CUHK(SZ) 2025 -2026
+
+=== PAGE 4 ===
+C
+a
+sh
+-
+and
+-
+C
+arry
+T
+r
+ade
+•Suppose thatFt,T>Ster(T−t).Isthere anarbitrage opportunity?
+•A cash-and-carrytrade: short theforward,buythespot,
+and  ﬁnance theposition byborrowing attheriskfree rate.
+cashﬂowatt cashﬂowatT
+selltheforward
+buy the spot 
+borrow atrater−St
+StFt,T
+−Ster(T−t)
+Total 0 Ft,T−Ster(T−t) 
+4 CUHK(SZ) 2025 -2026
+
+=== PAGE 5 ===
+R
+e
+v
+e
+rse
+C
+a
+sh
+-
+and
+-
+C
+arry
+T
+r
+ade
+•Suppose thatFt,T<Ster(T−t).Isthere anarbitrage opportunity?
+•A reversecash-and-carrytrade: buytheforward,short the
+spot,  andinvest theproceed sattheriskfree rate.
+cashﬂowatt cashﬂowatT
+buytheforward
+short thespot 
+invest atraterSt
+−St-Ft,T
+Ster(T−t)
+Total 0 Ster(T−t) −Ft,T
+5 CUHK(SZ) 2025 -2026
+
+=== PAGE 6 ===
+No
+-
+Arbit
+r
+a
+g
+e
+F
+or
+w
+a
+r
+d
+P
+ri
+c
+e
+(No
+Dividends)
+•Thefundamental noarbitrage relationship is
+Ft,T=Ster(T−t)
+•Theforward price isthefuture value ofthespotprice.
+•If the no -arbitrage principle is violated, a free lunch can be 
+made.
+•Anexample: Ifthecurrent stock price isSt=$50/share andthe 
+continuously compounded interest rate is 5%, the one-year 
+forwardpriceshouldbe$50×e.05=$52.56.
+6 CUHK(SZ) 2025 -2026
+
+=== PAGE 7 ===
+C
+a
+l
+endar
+ Sp
+r
+e
+ads
+•What istherelationship between forward prices onthe
+same asset butwithdifferent delivery dates?
+•They arelinked byaforward cash-and-carrytrade.
+•LetT1andT2(T1<T2)bethetwodeliverydates.
+t T1 T2
+buycontract 1
+sellcontract 2-Ft,T1
+Ft,T2
+total −Ft,T1 Ft,T2
+•Thisposition resembles aT-billfrom T1toT2.Therefore,
+the no-arbitrage relationship is
+Ft,T2 =er(T2−T1)Ft,T1 7 CUHK(SZ) 2025 -2026
+
+=== PAGE 8 ===
+Is
+the
+F
+or
+w
+a
+r
+d
+P
+ri
+c
+e
+Unbi
+a
+sed?
+•Compute theexpected return from alongone-yearforward 
+contract. Letαbetheexpected return onthestock.
+Expec tedReturn =E0[S1−F0,1]
+=E0[S1]−F0,1
+=(1+α)S0−(1+R)S0
+=(α−R)S0
+•Theforward price isabiased predictor ofthefuture spotprice. 
+Interpretation:
+•Aforward contract requires noinvestment, soearns onlythe
+risk premium (α−R)ontheunder lyingasset.
+8 CUHK(SZ) 2025 -2026α=       R       +       α−R
+Compensation for time Compensation for risk
+
+=== PAGE 9 ===
+T
+r
+an
+s
+action
+ C
+osts
+•Bidandaskforstockandforward:Sb<SaandFb<Fa
+•Borrowing rateexceeds lending rate:rb>rl
+•Per-transaction cost, k(payonce for each transact ioninforward
+and stock; deliver stock intoforward atexpiration)
+•Arbitrage notfeasible if
+•In general, there will be no -arbitrage regions rather than no -
+arbitrage prices.
+•Transaction costs always work against being able to 
+arbitrage; the region becomes wider if costs increase.
+9 CUHK(SZ) 2025 -2026(𝑆0𝑏−2𝑘)𝑒𝑟𝑙𝑇<𝐹0,𝑇<(𝑆0𝑎+2𝑘)𝑒𝑟𝑏𝑇
+
+=== PAGE 10 ===
+Dividends
+10 CUHK(SZ) 2025 -2026
+
+=== PAGE 11 ===
+F
+or
+w
+a
+r
+d
+P
+ricing
+ with
+Dividends
+•Suppose thatthestock paysadividend (D)attime t'before
+the deliverydate(T)oftheforwardcontract.
+•Then, thecashﬂows from cash-and-carry trade are
+t t′T
+buyspot
+sell forward 
+receivedividend  
+invest dividend−Pt
+D
+−DFt,T
+Der(T−t′)
+total −Pt0 Ft,T+Der(T−t′)
+•Thisposition resembles aT-billfrom ttoT.Therefore,
+the no-arbitrage relationship is
+Ft,T =er(T−t)Pt−Der(T−t′)
+11 CUHK(SZ) 2025 -2026
+
+=== PAGE 12 ===
+C
+ontinuous
+ Dividends
+•In many cases in this class, we will be treating dividends as if 
+they arepaid continuously. Thisisthestandard approach in
+this areatosimplify formulas.
+MICROSOFT CP (NasdaqGS:MSFT) Delayed quote data
+After Hours:25.80 0.04 (0.15%)
+Last Trade: 25.84Day's Range: 25.64-25.97
+Trade Time: Sep 1 52wk Range: 21.46-28.38
+Change: 0.14 (0.54%) Volume: 31,595,597
+PrevClose: 25.70 Avg Vol (3m): 67,722,900
+Open: 25.90 Market Cap: N/A
+Bid: 25.79 x10000 P/E(ttm):1d5d3m6m1y2y5ymax21.61
+Ask: 25.80 x400 EPS(ttm): 1.20
+Annual Report forMSF T
+1yTarget Est: 29.31 Div& Yield: 0.36 (1.40%)
+•Example 1:Microsoft currently pays a $0.09/share dividend 
+quarterly.Theannualdividend is$0.09*4=$0.36.The
+current share price is $25.84/share. So,the annual 
+dividend yield is d=0.36/25.84=1.40%.Then, the
+continuously compounded rateisδ=ln(1+d)=ln(1.014)=
+1.39%
+12 CUHK(SZ) 2025 -2026
+
+=== PAGE 13 ===
+•If you buy one share of a stock which pays dividends continuously 
+andyoureinvest those dividends when theyarepaid, attheend 
+oftheperiod ttoTyouwillhave 1×eδ(T−t)shares.
+•Example 2:Suppose youbuyoneshare ofMSFT stock andhold it for
+2years. Thedividends arepaidatacontinuously compounded 
+rate of 1.39% and you reinvest all the dividends when they are 
+paid, howmany shares doyouhave attheendoftwoyears?
+•Youwillhave1×e1.39%×2=1.0282 shares.
+13 CUHK(SZ) 2025 -2026
+
+=== PAGE 14 ===
+•Example 3:Suppose you want exactly 1 share of MSFT one year 
+from now. Thedividends arepaid ata continuously
+compounded rate of 1.39% and you reinvest all the dividends 
+when they are paid, howmany shares should youbuytoday?
+•Letxbethenumber ofshares tobuy .Youwant tochoose
+xsuch that→ xeδ(T−t)=1x=e−δ(T−t)
+•In thiscase, x=e−1.39%=0.9862 shares
+14 CUHK(SZ) 2025 -2026
+
+=== PAGE 15 ===
+F
+or
+w
+a
+r
+d
+P
+ricing
+ with
+C
+ontinuous
+ Dividends
+•Thecash andcarry with acontinuous dividend yield is
+done slightly differently.
+•Atdelivery youneed tohave oneshare ofstock. So,attime t
+you need to buy just enough stock so that when you reinvest 
+thedividends youhave accumulated exactly oneshare byT.
+t T
+buythespot
+selltheforward−Pt×1×e−δ(T−t)
+Ft,T
+total −Pte−δ(T−t) Ft,T
+•Thisposition again resembles aT-bill.Thus, theno-
+arbitrage relationship is
+Ft,T=er(T−t)Pte−δ(T−t)=Pte(r−δ)(T−t)
+15 CUHK(SZ) 2025 -2026
+
+=== PAGE 16 ===
+•Example:
+•Boeing’s current share price is $75.43/share and the continuously
+compounded dividend yield isln(1.016)=1.59%.If you wanted to create 
+a synthetic 3-month T-bill using Boeing stock, thecash ﬂows would be:
+16 CUHK(SZ) 2025 -2026
+
+=== PAGE 17 ===
+Treasury Bills (90day)c4.97
+Commercial Paper (Finl. 90day)a5.27
+Commercial Paper (Non -Finl.90day)a 5.22
+Certs ofDeposit (Resale 3Month) 5.36
+Certs ofDeposit (Resale 6Month) 5.43
+Federal Funds (Overnight)b5.24
+Eurodollars (90day)b5.40
+Treasury Bills (One Year)c5.07
+Treasury Notes (Two Year)c4.87
+•Thethree month continuously compounded T-billreturn is
+ln(1.0497)=4.85%
+•Since thisisariskless transaction, therateofreturn should
+be theriskless rate, i.e.,
+Ft,T ×.25=1.0122=e.0485$75.13
+which implies thatFt,T=1.0122×$75.13=$76.046
+17 CUHK(SZ) 2025 -2026
+
+=== PAGE 18 ===
+Stock Index Futures
+18 CUHK(SZ) 2025 -2026
+
+=== PAGE 19 ===
+S
+t
+ock
+Ind
+e
+x
+F
+utu
+r
+es
+•Deﬁnition: A stock index future is a futures contract whose payoff is
+based onthevalue ofsome index such astheDow Jones Industrial
+Average ortheS&P500.
+•These contracts arecashsettled, thatis,there isnophysical delivery.
+•Index futures traded attheChicago Mercantile Exchange include:
+•S&P500Index
+•E-MiniS&P500
+•S&PMidcap 400Index
+•S&P 500 Growth & Value Indices
+•E-Mini Nasdaq 100Index
+•E-Mini Dow 
+•E-Mini Russell2000 Index
+19 CUHK(SZ) 2025 -2026
+
+=== PAGE 20 ===
+The
+S&P
+500
+Ind
+e
+x
+•TheS&P500Index isdeﬁned as
+where niisthenumber ofshares outstanding ofﬁrmiandPi
+is thecurrent price pershare ofﬁrmi.
+•There areseveral things tonote about theindex:
+1.Thevalue oftheindex does nottakeintoaccount dividends.
+2.A portfoliowhich mimics theindex (excluding dividends)
+consists of shares in the 500 ﬁrms making up the index held in 
+their market proportions.
+20 CUHK(SZ) 2025 -2026𝐼𝑡=σ𝑖−1500𝑛𝑖𝑃𝑖
+𝑐𝑜𝑛𝑠𝑡𝑎𝑛𝑡
+
+=== PAGE 21 ===
+Gains/Losses
+ from
+ S&P
+500
+Index
+ Futures
+•Recall that index futures arecash settled, that isthere isnophysical
+delivery .
+•Suppose thefutures price onanS&P500contract isFt,T.Ifthevalue ofthe
+index atthematurity ofthecontract isITthen thebuyer’s proﬁt is
+Profit buyer =250(IT−Ft,T).
+Thebuyer earns (loses) $250 forevery point theindex isabove (below) the
+futures price.
+•Theseller 'sproﬁt is
+Profit seller =250(Ft,T−IT).
+Theseller earns (loses) $250forevery point theindex isbelow (above) the
+futures price.
+•Example:Ft,T=1260andIT=1250.
+•Thebuyer loses -$2500.
+•Thesellerearns$2500. 21 CUHK(SZ) 2025 -2026
+
+=== PAGE 22 ===
+P
+ricing
+ S
+t
+ock
+Ind
+e
+x
+F
+utu
+r
+es
+•When pricing afutures contract, weignore marking -to-market
+andtreat afutures price tobethesame asthecorresponding
+forward price.
+•Inthecase ofstock index futures, weassume thattheindex
+paysacontinuous dividend yield ofδ.
+•According toour discuss ion onforward pricing with
+continuous dividend s,theno-arbitrage futures price is
+Ft,T=Ite(r−δ)(T−t)
+•Theformula foracalendar spread is
+Ft,T2 =Ft,T1e(r−δ)(T2−T1)
+22 CUHK(SZ) 2025 -2026
+
+=== PAGE 23 ===
+•S&PandNasdaq Futures Prices in10/2025
+E-Mini Nasdaq -100
+Data retrieved at10/29/2503:43:08•Allquotes areinexchange local time •Data provided byCME Group
+E-Mini Nasdaq 100   Dec ‘2526298.50   +135.00 26179.75 26309.75 26164.50 45462     298026 CME 10/29/2503:33:59
+23E-Mini S&P 500
+Data retrieved at10/29/2503:38:48 CT •Allquotes areinexchange local time •Data provided byCME Group
+Contract Month Last  Change     Open High Low  Volume OpenInt Exch  DateTime
+E-Mini S&P 500  Dec ‘256943.50 +17.75 6926.75 6949.25 6924.50 65241 1902420 CME 10/29/2503:29:59
+E-Mini S&P 500  Mar ‘267009 .00 +23.75 6985.75 7009.00 6985.00 224 48378 CME 10/29/2503:20:57
+E-Mini Nasdaq 100   Mar ‘2626559.25   +136.50 26432.25 26566.25 26428.75 110         1571 CME 10/29/2503:22:51
+E-Mini Nasdaq 100   Jun‘2626732.00   +98.50 26732.00 26732.00 26732.00 3             32 CME 10/29/2500:01:27Contract Month    Last Change Open High Low Volum eOpenInt ExchDate Time
+CUHK(SZ) 2025 -2026
+
+=== PAGE 24 ===
+24•S&PFutures Prices in10/2024
+E-Mini S&P 500
+Allquotes areinexchange local time •Data provided bydatabento
+Contract Month Last  Volume OpenInt Exch              Date
+E-Mini S&P 500  Dec ‘24 5884.25 1138550 2147226 CME 10/29/24
+E-Mini S&P 500  Mar ‘25 5945.00 508 35384 CME 10/29/24
+CUHK(SZ) 2025 -2026
+
+=== PAGE 25 ===
+•S&PandNasdaq Futures Prices in8/2004
+SData retrieved at08/11/04 11:54:31 •Allquotes areinexchange local time •Data provided byFutureSource
+Contract Month Last  Change     Open High Low  Volume OpenInt Exch Date Time
+E-Mini S&P 500  Sep '041071.25 -5.00 1076.25 1076.25 1065.25 418183e 617668 CMEE 08/11/04 11:44:22
+E-Mini S&P 500  Dec '041071.00 -5.25 1073.50 1075.00 1066.75 174e   48378 CMEE 08/11/04 11:30:51
+Nasdaq 100Comp. -cme
+Data retrieved at08/11/04 11:55:57 •Allquotes areinexchange local time •Data provided byFutureSource
+Contract Month Last Change Open High LowVolum eOpenInt Exch Date Time
+Nasdaq 100   Sep '04 1318.00 -18.50  1336.50  1337.00  1310.50     9989 66656 CME 08/11/04 11:42:37
+Nasdaq 100   Dec '04 1341.50y 2 2323  CME 08/10/04 15:23:39
+Nasdaq 100   Mar '05 1346.50y 3CME 08/10/04 15:23:40
+Nasdaq 100 Index 1317.26 -29.45  1319.70  1323.85  1309.50 CME 08/11/04  11:45:44
+25 CUHK(SZ) 2025 -2026
+
+=== PAGE 26 ===
+Ind
+e
+x
+Arbit
+r
+a
+g
+e
+•Suppose the current value of the S&P 500 index is 1400, the 
+continuously compounded interest rate is 6% and the 
+continuously compounded dividend yield ontheindex is2%.
+•What isthefuture sprice foracontract which matures in
+one year?
+Ft,T=1400e(.06−.02)×1=1457.135
+•Suppose thattraders think thattheS&P500isovervalued. Since 
+futures have lower transaction costs, traders sell S&P 500 
+futures instead of the individual stocks making up the S&P 500. 
+As a result of this selling pressure, the future sprice for the 
+one-year contract drops to 1420 but the index is stillat 1400. 
+What should youdo?
+26 CUHK(SZ) 2025 -2026
+
+=== PAGE 27 ===
+•Thefuture isundervalued relative totheindex.
+•Y ou should buy the futures, sell the index and invest the 
+proceeds inaT-Bill,i.e.,youshoulddoareversecash-and-
+carry arbitrage.
+t T
+short theindex  
+buythefutures1400×250×e−2%−250IT
+250(IT−1420 )
+1400×250×e−2%×e6%=364283 .8 lendtheproceeds -1400×250×e−2%
+total 0 364283 .8 −250×1420 =9283 .77
+27 CUHK(SZ) 2025 -2026
+
+=== PAGE 28 ===
+Using Index Futures
+28 CUHK(SZ) 2025 -2026
+
+=== PAGE 29 ===
+U
+sing
+S
+t
+ock
+Ind
+e
+x
+F
+utu
+r
+es
+•Suppose youownanindex portfolio, butbelieve theindex will fall.
+•Selling theportfolio andbuying bonds canhave large 
+transaction costs.
+•Wecanuseindex futures toperform asset allocation
+Cashﬂows
+Transaction T oday 1year,S1 =1300 1year,S1 =1500
+Ownportfolio @$1400 -$1400 $1300 $1500
+Short futures @$1450 0 $1450 -$1300 $1450 -$1500
+T otal -$1400 $1450 $1450
+•Index andother mutual funds often useindex futures to 
+manage cash inﬂows andoutﬂows.
+•Thisexample assumes aperfect correlation between theindex and
+theportfolio.
+29 CUHK(SZ) 2025 -2026
+
+=== PAGE 30 ===
+Imper
+ f
+ect
+Hed
+g
+e
+•Suppose youwant tohedge aportfolio withanS&P500Index 
+future. Your portfolio is not perfectly correlated with the S&P 
+500.
+•Theimperfect correlation between theportfolio andindex 
+contract raises twoissues
+•Howdoyoupickthehedge ratio tomaximize theeffectiveness of the
+hedge?
+•Howdoyoumeasure theeffectiveness ofthehedge?
+30 CUHK(SZ) 2025 -2026
+
+=== PAGE 31 ===
+•Letthereturn andinvested dollars onyourportfolio berpand
+Ip.
+•LetNbethenotional amount ofthefutures contract.
+•Thefuturesposition earnstheriskpremium, rS&P−r.
+•Ifweshort HS&Pfuturescontracts, thereturn onthe
+hedged position is
+𝐻𝑒𝑑𝑔𝑒𝑑𝑟𝑒𝑡𝑢𝑟𝑛=𝑟𝑝𝐼𝑝+𝐻×𝑁×(𝑟𝑆&𝑃−𝑟)
+•Thevariance ofthehedged return is 
+𝑉𝑎𝑟=𝜎𝑝2𝐼𝑝2+𝐻2𝑁2𝜎𝑆&𝑃2+2×𝐶𝑜𝑣(𝑟𝑝,𝑟𝑆&𝑃)𝐼𝑝𝐻𝑁
+31 CUHK(SZ) 2025 -2026
+
+=== PAGE 32 ===
+•Select Htominimize thevariance:
+𝐻∗=− 𝐼𝑝
+𝑁𝐶𝑜𝑣(𝑟𝑝,𝑟𝑆&𝑃)
+𝜎𝑆&𝑃2 = − 𝐼𝑝
+𝑁𝛽𝑝
+•Note that this is based on returns , and hence we measure the
+covariance ofreturns, notlevels ofthestock and index.
+•Thehedge ratio depends ontheratio ofthemarket value ofthe 
+portfolio, Ip,tothenotional value oftheS&P500contract, N.
+hedged•Thevarian ceofthehedgedportfolio,σ2 ,  is
+𝜎ℎ𝑒𝑑𝑔𝑒𝑑2=𝜎𝑝2𝐼𝑝2(1−𝜌2)
+where ρ=Cov(rp,rS&P)/(σS&Pσp)isthecorrelation coefﬁcient 
+between theportfolio andtheS&P500index.32 CUHK(SZ) 2025 -2026
+
+=== PAGE 33 ===
+Hedging 
+ E
+x
+amp
+l
+e
+•Microsoft hasabeta ofabout 1.3.Suppose wewant tohedge
+$100million ofMicrosoft stockwithS&Pfuturesandthe
+S&P index is1100.The optimal number of contracts to 
+hedge is:
+1100×250H* =-100,000,000×1.3=-472.73
+33 CUHK(SZ) 2025 -2026
+
+=== PAGE 34 ===
+Currency Futures
+34 CUHK(SZ) 2025 -2026
+
+=== PAGE 35 ===
+C
+ur
+r
+ency
+F
+utu
+r
+es
+•Acurrency futures contract istheobligation toexchange a 
+foreign currency ataspeciﬁc rate.
+•Think oftheunderlying asset asamoney market account 
+denominated intheforeign currency.
+•Thus, iftheone-year futures exchange rateis1.20dollars perEuro, 
+wecanguarantee thatwecanbuya10,000 money market account 
+inoneyearfor$12,000
+•Interest onthemoney market account isanalogous toadividend.
+•Wedenote the foreign risk-freeratebyrf,anddomestic risk-free
+rate byrd.
+•Then, cash-and-carry trades imply ano-arbitrage relationship :
+Ft,T =Pte(rd−rf)(T−t)
+where Ptisthespotexchange rate.
+35 CUHK(SZ) 2025 -2026
+
+=== PAGE 36 ===
+•Suppose Pt=0.9,rd=0.05,rf=0.03:
+F0,2=0.9e(0.05−0.03)×2=0.93673
+•Theforward price (0.93673) exceeds thespotprice (0.90)
+because thedomestic interest rateexceeds theforeign
+interest rate.
+36 CUHK(SZ) 2025 -2026
+
+=== PAGE 37 ===
+E-Mini Nasdaq -100British Pound
+Data retrieved at 10/29/2504:54:41 CT• Allquotes are inexchange local time •Data provided by CME Group
+Contract Month     Last Change Open High Low Volume OpenInt Exch Date Time
+British Pound Dec ‘ 251.3227 -0.0052 1.3275 1.3281 1.3198 28471 245427 CME 29/10/25 04:50:58
+British Pound Jan ‘261.3236 -0.0042 1.3271 1.3271 1.3236 273 254CME 29/10/25 04:46:23
+British Pound Feb‘261.3277 -0.0077 1.3230 1.3230 1.3200 3 11 CME 29/10/25 04:09:49
+British Pound Mar‘261.3211 -0.0064 1.3253 1.3253 1.3197 5 1322 CME 29/10/25 04:34:34
+British Pound Sep ‘26 1.3219 -0.0044 1.3219 1.3219 1.3219 2 47 CME 29/10/25 03:26:12
+British Pound Index 1.3217 -0.00523 1.3272 1.3280 1.3199 29/10/25
+Japanese Yen
+Data retrieved at 10/29/2505:14:42 CT • Allquotes are inexchange local time • Data provided by CME Group
+Contract Month     Last Change Open High Low Volume OpenInt Exch Date Time
+Japanese Yen Dec ‘ 250.0065985 -0.000007 0.0066055 0.0066295 0.006586 65813 318866 CME 29/10/25 05:05:54
+Japanese Yen Jan ‘260.006630 +0.0000015 0.0066515 0.0066515 0.00630 6 39CME 28/10/25 23:05:24
+Japanese Yen Feb‘260.006644 +0.000001 0.006644 0.006644 0.006644 2 6 CME 29/10/25 03:04:45
+Japanese Yen Mar‘260.006653 -0.0000075 0.006657 0.006682 0.006642 331 1148 CME 29/10/25 04:54:02
+Japanese Yen Jun ‘26 0.006696 -0.000013 0.006720 0.006726 0.006696 24 1054 CME 29/10/25 04:05:41
+Japanese Yen Index 0.0066 -0.000016 0.0066 0.0066 0.0066 29/10/25
+37
+ CUHK(SZ) 2025 -2026
+
+=== PAGE 38 ===
+Extra: Quiz
+38 CUHK(SZ) 2025 -2026
+
+=== PAGE 39 ===
+Review Questions
+•1) Name some advantages that futures contracts have over forward 
+contracts.
+•2) Explain the impact transaction costs have on the ability to make 
+arbitrage profits in forward and futures markets.
+39 CUHK(SZ) 2025 -2026
+
+=== PAGE 40 ===
+Review Questions
+•3) Suppose we see a sudden increase in the total number of S&P 500 
+Index Futures contracts shorted. This indicates that:
+•A) the stock market will go up in the near future.
+•B) the stock market will go down in the near future.
+•C) From this, we cannot tell whether the stock market will go up or 
+down. 
+•4) Suppose the S&P 500 index futures price is currently 1,200. You wish to 
+purchase four futures contracts on margin. Assuming a 10% initial margin, 
+what is the value of the initial margin (Note that the notional value of 
+one contract is $250 ×price)?
+•A) $250,000
+•B) $120,000
+•C) $150,000
+40 CUHK(SZ) 2025 -2026
